@@ -112,9 +112,10 @@ export function conectarMantener(alCompletar) {
 
   const empezar = (e) => {
     if (mantenerEstado) return;
-    e.preventDefault();
+    // Nada de preventDefault aquí: impediría que el botón reciba el foco
+    // y con ello el manejo por teclado. El CSS ya evita selección y scroll.
     boton.classList.add('pulsando');
-    boton.setPointerCapture?.(e.pointerId);
+    try { boton.setPointerCapture?.(e.pointerId); } catch { /* ratón sin captura */ }
     mantenerEstado = { inicio: performance.now(), marco: 0 };
     mantenerEstado.marco = requestAnimationFrame(tic);
   };
