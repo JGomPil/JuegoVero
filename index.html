@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!--
+  Política de seguridad de contenido: nada externo. Sin conexiones a otros
+  dominios, sin scripts en línea, sin recursos de terceros.
+-->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="index, follow">
+<meta name="description" content="Juego para dos personas con un solo móvil: uno responde en secreto y el otro adivina. Sin cuentas, sin servidor y sin guardar respuestas.">
+<meta name="theme-color" content="#161022">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="¿Cuánto me conoces?">
+<title>¿Cuánto me conoces?</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="iconos/icono-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="iconos/apple-touch-icon.png">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<a class="salto" href="#principal">Saltar al contenido</a>
+
+<main id="principal">
+
+  <!-- ───────────────────────── INICIO ───────────────────────── -->
+  <section class="pantalla activa" id="p-inicio" aria-label="Inicio">
+    <div class="bloque centrado">
+      <h1 class="titulo">¿Cuánto<br><em>me conoces</em>?</h1>
+      <p class="lema">Un móvil, dos personas, por turnos.<br>Uno responde en secreto y el otro adivina.</p>
+      <button class="btn btn-grande btn-primario" id="btn-jugar-ya">Jugar ya</button>
+      <p class="pie-boton">Partida normal · 10 preguntas · ambiente mezcla</p>
+    </div>
+
+    <details class="plegable" id="det-ajustes">
+      <summary><span>Ajustar la partida</span></summary>
+      <div class="plegable-cuerpo">
+
+        <fieldset class="grupo">
+          <legend>Duración</legend>
+          <div class="fichas" role="radiogroup" aria-label="Duración" id="grp-duracion">
+            <button type="button" class="ficha" role="radio" data-valor="rapida" aria-checked="false">Rápida<small>6 preguntas</small></button>
+            <button type="button" class="ficha" role="radio" data-valor="normal" aria-checked="true">Normal<small>10 preguntas</small></button>
+            <button type="button" class="ficha" role="radio" data-valor="larga" aria-checked="false">Larga<small>20 preguntas</small></button>
+          </div>
+        </fieldset>
+
+        <fieldset class="grupo">
+          <legend>Ambiente</legend>
+          <div class="fichas" role="radiogroup" aria-label="Ambiente" id="grp-ambiente">
+            <button type="button" class="ficha" role="radio" data-valor="risas" aria-checked="false">Risas<small>ligeras</small></button>
+            <button type="button" class="ficha" role="radio" data-valor="conocernos" aria-checked="false">Conocernos<small>más hondas</small></button>
+            <button type="button" class="ficha" role="radio" data-valor="mezcla" aria-checked="true">Mezcla<small>de todo</small></button>
+          </div>
+        </fieldset>
+
+        <div class="grupo">
+          <label class="interruptor">
+            <input type="checkbox" id="chk-picante">
+            <span class="palanca" aria-hidden="true"></span>
+            <span class="interruptor-texto">
+              Preguntas picantes
+              <small>Tono pícaro y sugerente. Desactivado por defecto.</small>
+            </span>
+          </label>
+        </div>
+
+        <fieldset class="grupo">
+          <legend>Nombres <span class="opcional">opcionales, no se guardan</span></legend>
+          <div class="campos">
+            <label class="campo campo-j1">
+              <span>Quien empieza</span>
+              <input type="text" id="nombre1" maxlength="14" placeholder="Jugador 1" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="next">
+            </label>
+            <label class="campo campo-j2">
+              <span>La otra persona</span>
+              <input type="text" id="nombre2" maxlength="14" placeholder="Jugador 2" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done">
+            </label>
+          </div>
+        </fieldset>
+
+        <button class="btn btn-secundario" id="btn-empezar">Empezar con estos ajustes</button>
+      </div>
+    </details>
+
+    <p class="record" id="record" hidden></p>
+
+    <details class="plegable plegable-tenue">
+      <summary><span>Privacidad</span></summary>
+      <div class="plegable-cuerpo texto-largo">
+        <p>Este juego funciona entero dentro del móvil. No hay servidor, ni cuentas, ni cookies, ni medición de uso, ni ningún recurso de fuera.</p>
+        <ul>
+          <li>Las respuestas viven solo en la memoria de la página y se borran al pasar a la siguiente pregunta.</li>
+          <li>Del resumen final solo se conservan los puntos, nunca lo que se contestó.</li>
+          <li>Los nombres son opcionales y no se guardan en ningún sitio.</li>
+          <li>En el móvil solo quedan los ajustes, los números de las preguntas ya vistas y el récord.</li>
+          <li>Si recargas o cierras la página, la partida se pierde. Es a propósito.</li>
+        </ul>
+        <button class="btn btn-peligro" id="btn-borrar">Borrar todo lo guardado</button>
+        <p class="aviso" id="aviso-borrado" role="status" aria-live="polite"></p>
+      </div>
+    </details>
+  </section>
+
+  <!-- ───────────────────────── PASE DE MÓVIL ───────────────────────── -->
+  <section class="pantalla" id="p-pase" aria-label="Pasar el móvil" hidden>
+    <div class="bloque centrado">
+      <p class="sobretitulo" id="pase-motivo">Le toca responder a</p>
+      <h2 class="nombre-grande" id="pase-nombre">Jugador 1</h2>
+      <p class="instruccion">Pásale el móvil y que lo mantenga pulsado.</p>
+      <button class="mantener" id="btn-mantener">
+        <span class="mantener-aro" aria-hidden="true"></span>
+        <span class="mantener-texto">Mantén<br>pulsado</span>
+      </button>
+      <p class="pie-boton" id="pase-progreso"></p>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── RESPONDER / ADIVINAR ───────────────────────── -->
+  <section class="pantalla" id="p-pregunta" aria-label="Pregunta" hidden>
+    <header class="barra">
+      <span class="contador" id="preg-contador">1 / 10</span>
+      <span class="marcador" id="preg-marcador"></span>
+    </header>
+    <div class="bloque">
+      <p class="etiqueta-modo" id="preg-modo">Responde en secreto</p>
+      <h2 class="pregunta" id="preg-texto">…</h2>
+      <div class="opciones" id="preg-opciones"></div>
+      <div class="escala" id="preg-escala" hidden>
+        <div class="escala-botones" id="escala-botones"></div>
+        <div class="escala-etiquetas"><span id="escala-min"></span><span id="escala-max"></span></div>
+      </div>
+    </div>
+    <footer class="barra-inferior">
+      <button class="btn btn-primario" id="btn-confirmar" disabled>Confirmar</button>
+      <p class="nota-privacidad" id="preg-nota">Nadie más verá esto.</p>
+    </footer>
+  </section>
+
+  <!-- ───────────────────────── REVELACIÓN ───────────────────────── -->
+  <section class="pantalla" id="p-revelacion" aria-label="Revelación" hidden>
+    <header class="barra">
+      <span class="contador" id="rev-contador">1 / 10</span>
+      <span class="marcador" id="rev-marcador"></span>
+    </header>
+    <div class="bloque">
+      <h2 class="pregunta pregunta-pequena" id="rev-pregunta">…</h2>
+      <div class="tarjetas">
+        <article class="tarjeta tarjeta-j1" id="rev-tarjeta-real">
+          <p class="tarjeta-quien" id="rev-quien-real">Jugador 1 contestó</p>
+          <p class="tarjeta-valor" id="rev-valor-real">…</p>
+        </article>
+        <article class="tarjeta tarjeta-j2" id="rev-tarjeta-adivina">
+          <p class="tarjeta-quien" id="rev-quien-adivina">Jugador 2 dijo</p>
+          <p class="tarjeta-valor" id="rev-valor-adivina">…</p>
+        </article>
+      </div>
+      <p class="veredicto" id="rev-veredicto" role="status" aria-live="polite">…</p>
+    </div>
+    <footer class="barra-inferior">
+      <button class="btn btn-primario" id="btn-siguiente">Siguiente</button>
+    </footer>
+  </section>
+
+  <!-- ───────────────────────── RESUMEN ───────────────────────── -->
+  <section class="pantalla" id="p-resumen" aria-label="Resumen" hidden>
+    <div class="bloque centrado">
+      <p class="sobretitulo">Se acabó</p>
+      <h2 class="titulo-resumen" id="res-titular">Empate</h2>
+      <div class="marcador-final">
+        <div class="marcador-lado marcador-j1">
+          <span class="marcador-nombre" id="res-nombre1">Jugador 1</span>
+          <span class="marcador-puntos" id="res-puntos1">0</span>
+        </div>
+        <span class="marcador-sep">·</span>
+        <div class="marcador-lado marcador-j2">
+          <span class="marcador-nombre" id="res-nombre2">Jugador 2</span>
+          <span class="marcador-puntos" id="res-puntos2">0</span>
+        </div>
+      </div>
+      <p class="res-detalle" id="res-detalle"></p>
+      <p class="res-record" id="res-record" hidden></p>
+      <div class="acciones">
+        <button class="btn btn-primario" id="btn-otra">Jugar otra vez</button>
+        <button class="btn btn-fantasma" id="btn-inicio">Volver al inicio</button>
+      </div>
+      <p class="nota-privacidad">De la partida solo se han guardado los puntos del récord. Las respuestas ya no existen.</p>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── PAUSA ───────────────────────── -->
+  <section class="pantalla" id="p-pausa" aria-label="Partida en pausa" hidden>
+    <div class="bloque centrado">
+      <h2 class="titulo-pausa">Partida en pausa</h2>
+      <p class="instruccion">Nada se ve desde aquí. Puedes seguir donde lo dejasteis.</p>
+      <div class="acciones">
+        <button class="btn btn-primario" id="btn-reanudar">Seguir jugando</button>
+        <button class="btn btn-fantasma" id="btn-abandonar">Terminar la partida</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── ERROR ───────────────────────── -->
+  <section class="pantalla" id="p-error" aria-label="Error" hidden>
+    <div class="bloque centrado">
+      <h2 class="titulo-pausa">No se ha podido cargar el juego</h2>
+      <p class="instruccion" id="error-detalle">Falta el banco de preguntas.</p>
+      <button class="btn btn-primario" id="btn-recargar">Reintentar</button>
+    </div>
+  </section>
+
+</main>
+
+<div class="brindis" id="brindis" role="status" aria-live="polite" hidden></div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

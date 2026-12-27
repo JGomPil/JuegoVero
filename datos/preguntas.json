@@ -1,0 +1,3986 @@
+{
+ "version": 1,
+ "actualizado": "2026-12-27",
+ "preguntas": [
+  {
+   "id": "gus01",
+   "tipo": "opciones",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "¿Qué haría {nombre} con una tarde libre inesperada?",
+   "opciones": [
+    "Dormir una siesta de las largas",
+    "Quedar con alguien a tomar algo",
+    "Ponerse una serie y no moverse",
+    "Salir a andar sin rumbo fijo"
+   ]
+  },
+  {
+   "id": "gus02",
+   "tipo": "opciones",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "¿Qué música pone {nombre} mientras limpia la casa?",
+   "opciones": [
+    "Pop de los 2000",
+    "Rumba o algo bailable",
+    "Rock con guitarras",
+    "Lo primero que salga en aleatorio"
+   ]
+  },
+  {
+   "id": "gus03",
+   "tipo": "esto_o_aquello",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "Para desconectar de verdad, ¿qué elige {nombre}?",
+   "opciones": [
+    "Playa",
+    "Montaña"
+   ]
+  },
+  {
+   "id": "gus04",
+   "tipo": "escala",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "Del 1 al 10, ¿cuánto disfruta {nombre} de un plan de cine en pantalla grande?",
+   "min_etiqueta": "Prefiere el sofá",
+   "max_etiqueta": "Iría cada semana"
+  },
+  {
+   "id": "gus05",
+   "tipo": "opciones",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "¿Qué sección mira primero {nombre} al entrar en una tienda grande?",
+   "opciones": [
+    "Las ofertas",
+    "Lo nuevo de temporada",
+    "Las cosas para casa",
+    "Va directo a lo que necesita"
+   ]
+  },
+  {
+   "id": "gus06",
+   "tipo": "opciones",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "¿Qué tipo de peli le pone {nombre} a alguien que acaba de llegar a su casa?",
+   "opciones": [
+    "Una comedia tonta",
+    "Un clásico que se sabe de memoria",
+    "Algo de miedo",
+    "Un documental interesante"
+   ]
+  },
+  {
+   "id": "gus07",
+   "tipo": "esto_o_aquello",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "¿Qué prefiere {nombre} un sábado por la noche?",
+   "opciones": [
+    "Salir y volver tarde",
+    "Quedarse en casa"
+   ]
+  },
+  {
+   "id": "gus08",
+   "tipo": "opciones",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "¿Cómo consume {nombre} una serie que le engancha?",
+   "opciones": [
+    "Un capítulo por noche",
+    "Maratón hasta las tantas",
+    "Dos o tres y a dormir",
+    "La deja a medias y la retoma meses después"
+   ]
+  },
+  {
+   "id": "gus09",
+   "tipo": "escala",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "Del 1 al 10, ¿cuánto le gusta a {nombre} bailar en público?",
+   "min_etiqueta": "Ni muerto",
+   "max_etiqueta": "El primero en la pista"
+  },
+  {
+   "id": "gus10",
+   "tipo": "opciones",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "¿Qué red o app abre {nombre} sin darse cuenta cuando se aburre?",
+   "opciones": [
+    "Vídeos cortos",
+    "Mensajes",
+    "Noticias",
+    "La galería de fotos"
+   ]
+  },
+  {
+   "id": "gus11",
+   "tipo": "opciones",
+   "categoria": "gustos",
+   "nivel": 2,
+   "texto": "¿Qué tipo de regalo le hace más ilusión a {nombre}?",
+   "opciones": [
+    "Algo hecho a mano",
+    "Un plan juntos",
+    "Algo práctico que necesitaba",
+    "Una tontería con significado"
+   ]
+  },
+  {
+   "id": "gus12",
+   "tipo": "esto_o_aquello",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "¿Qué le pega más a {nombre}?",
+   "opciones": [
+    "Leer un libro en papel",
+    "Escuchar un pódcast"
+   ]
+  },
+  {
+   "id": "gus13",
+   "tipo": "opciones",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} cuando suena una canción que le encanta en el coche?",
+   "opciones": [
+    "La canta a pleno pulmón",
+    "Sube el volumen y calla",
+    "Marca el ritmo con el volante",
+    "La pone otra vez al acabar"
+   ]
+  },
+  {
+   "id": "gus14",
+   "tipo": "opciones",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "¿Qué estación del año le va más a {nombre}?",
+   "opciones": [
+    "Primavera",
+    "Verano",
+    "Otoño",
+    "Invierno"
+   ]
+  },
+  {
+   "id": "gus15",
+   "tipo": "escala",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "Del 1 al 10, ¿cuánto le gusta a {nombre} el ruido de un bar lleno?",
+   "min_etiqueta": "Insoportable",
+   "max_etiqueta": "Le da vida"
+  },
+  {
+   "id": "gus16",
+   "tipo": "opciones",
+   "categoria": "gustos",
+   "nivel": 2,
+   "texto": "¿Qué tipo de humor le hace más gracia a {nombre}?",
+   "opciones": [
+    "El absurdo",
+    "El sarcasmo fino",
+    "Los chistes malos de toda la vida",
+    "Las situaciones incómodas"
+   ]
+  },
+  {
+   "id": "gus17",
+   "tipo": "opciones",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "Si {nombre} tuviera que aprender algo nuevo este año, ¿qué elegiría?",
+   "opciones": [
+    "Un instrumento",
+    "Un idioma",
+    "Cocinar en serio",
+    "Algo manual, como carpintería o cerámica"
+   ]
+  },
+  {
+   "id": "gus18",
+   "tipo": "esto_o_aquello",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "¿Qué prefiere {nombre} en un museo?",
+   "opciones": [
+    "Ir con audioguía y leerlo todo",
+    "Dar una vuelta rápida y quedarse con lo que le llame"
+   ]
+  },
+  {
+   "id": "gus19",
+   "tipo": "opciones",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "¿Qué deporte vería {nombre} un domingo por la tarde sin quejarse?",
+   "opciones": [
+    "Fútbol",
+    "Tenis",
+    "Baloncesto",
+    "Ninguno, cambiaría de canal"
+   ]
+  },
+  {
+   "id": "gus20",
+   "tipo": "opciones",
+   "categoria": "gustos",
+   "nivel": 2,
+   "texto": "¿Qué le relaja de verdad a {nombre} después de un día duro?",
+   "opciones": [
+    "Una ducha larga",
+    "Salir a andar",
+    "Hablar con alguien de confianza",
+    "Silencio y no hacer nada"
+   ]
+  },
+  {
+   "id": "gus21",
+   "tipo": "escala",
+   "categoria": "gustos",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cuánto le gusta a {nombre} ser el centro de atención en una fiesta?",
+   "min_etiqueta": "Prefiere un rincón",
+   "max_etiqueta": "Se crece"
+  },
+  {
+   "id": "gus22",
+   "tipo": "opciones",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "¿Qué tipo de foto hace más {nombre} con el móvil?",
+   "opciones": [
+    "Paisajes",
+    "Comida",
+    "Gente",
+    "Capturas de pantalla de cosas random"
+   ]
+  },
+  {
+   "id": "gus23",
+   "tipo": "opciones",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "¿Cómo se toma {nombre} los planes improvisados?",
+   "opciones": [
+    "Encantado, cuanto más improvisado mejor",
+    "Le cuesta arrancar pero luego disfruta",
+    "Necesita saberlo con un día",
+    "Prefiere que le avisen con tiempo"
+   ]
+  },
+  {
+   "id": "gus24",
+   "tipo": "esto_o_aquello",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "¿Qué elige {nombre} para una tarde de domingo?",
+   "opciones": [
+    "Un paseo largo",
+    "Un sofá y una manta"
+   ]
+  },
+  {
+   "id": "gus25",
+   "tipo": "opciones",
+   "categoria": "gustos",
+   "nivel": 2,
+   "texto": "¿Qué tipo de libro acaba {nombre} de verdad?",
+   "opciones": [
+    "Novela con mucha trama",
+    "Algo para aprender",
+    "Biografías o historias reales",
+    "El que le hayan regalado y le dé pena dejar"
+   ]
+  },
+  {
+   "id": "gus26",
+   "tipo": "opciones",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "¿Qué le parece a {nombre} un plan de casa rural con amigos?",
+   "opciones": [
+    "El mejor plan posible",
+    "Bien, pero solo dos noches",
+    "Depende mucho de la compañía",
+    "Prefiere una ciudad"
+   ]
+  },
+  {
+   "id": "gus27",
+   "tipo": "escala",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "Del 1 al 10, ¿cuánto le gusta a {nombre} madrugar los findes?",
+   "min_etiqueta": "Imposible",
+   "max_etiqueta": "Le encanta"
+  },
+  {
+   "id": "gus28",
+   "tipo": "opciones",
+   "categoria": "gustos",
+   "nivel": 2,
+   "texto": "¿Qué tipo de conversación disfruta más {nombre}?",
+   "opciones": [
+    "Cotilleos y risas",
+    "Planes y proyectos",
+    "Dar vueltas a ideas raras",
+    "Recordar cosas vividas"
+   ]
+  },
+  {
+   "id": "gus29",
+   "tipo": "opciones",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "Si {nombre} entra en una librería, ¿dónde acaba?",
+   "opciones": [
+    "En novedades",
+    "En la mesa de ofertas",
+    "En la sección de cómics o ilustrados",
+    "Mirando las libretas y los bolis"
+   ]
+  },
+  {
+   "id": "gus30",
+   "tipo": "esto_o_aquello",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "En directo, ¿qué prefiere {nombre}?",
+   "opciones": [
+    "Un concierto pequeño",
+    "Un festival enorme"
+   ]
+  },
+  {
+   "id": "gus31",
+   "tipo": "opciones",
+   "categoria": "gustos",
+   "nivel": 2,
+   "texto": "¿Qué prenda tiene {nombre} repetida en varios colores?",
+   "opciones": [
+    "Camisetas básicas",
+    "Sudaderas",
+    "Camisas",
+    "Pantalones cómodos"
+   ]
+  },
+  {
+   "id": "gus32",
+   "tipo": "opciones",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} con una planta que le regalan?",
+   "opciones": [
+    "La cuida con devoción",
+    "La riega cuando se acuerda",
+    "La deja en la ventana y a ver qué pasa",
+    "La coloca bonita y se olvida"
+   ]
+  },
+  {
+   "id": "gus33",
+   "tipo": "escala",
+   "categoria": "gustos",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cuánto le gusta a {nombre} probar cosas que nunca ha hecho?",
+   "min_etiqueta": "Mejor lo conocido",
+   "max_etiqueta": "Siempre dice que sí"
+  },
+  {
+   "id": "gus34",
+   "tipo": "opciones",
+   "categoria": "gustos",
+   "nivel": 1,
+   "texto": "¿Qué tipo de juego elegiría {nombre} una noche con amigos?",
+   "opciones": [
+    "Uno de mesa con reglas largas",
+    "Cartas rápidas",
+    "Uno de preguntas y risas",
+    "Karaoke"
+   ]
+  },
+  {
+   "id": "man01",
+   "tipo": "opciones",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} nada más entrar en casa?",
+   "opciones": [
+    "Quitarse los zapatos",
+    "Dejar las llaves siempre en el mismo sitio",
+    "Abrir la nevera sin motivo",
+    "Encender algo: música, tele o radio"
+   ]
+  },
+  {
+   "id": "man02",
+   "tipo": "opciones",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "¿Cómo carga {nombre} el lavavajillas?",
+   "opciones": [
+    "Con un sistema sagrado",
+    "Metiendo cosas donde quepan",
+    "Lo justo para que cierre",
+    "Prefiere lavar a mano"
+   ]
+  },
+  {
+   "id": "man03",
+   "tipo": "escala",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "Del 1 al 10, ¿cuánto le molesta a {nombre} que dejen un cajón medio abierto?",
+   "min_etiqueta": "Ni lo ve",
+   "max_etiqueta": "No puede seguir hasta cerrarlo"
+  },
+  {
+   "id": "man04",
+   "tipo": "opciones",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} con la alarma del despertador?",
+   "opciones": [
+    "Se levanta a la primera",
+    "Pone tres y las apaga todas",
+    "Usa el aplazar hasta el final",
+    "No necesita alarma"
+   ]
+  },
+  {
+   "id": "man05",
+   "tipo": "esto_o_aquello",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "¿Cómo tiene {nombre} el móvil normalmente?",
+   "opciones": [
+    "Con mil notificaciones sin abrir",
+    "Todo leído y a cero"
+   ]
+  },
+  {
+   "id": "man06",
+   "tipo": "opciones",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "¿Cómo dobla {nombre} la ropa recién tendida?",
+   "opciones": [
+    "Con mucho cuidado y por tipos",
+    "Rápido y a la pila",
+    "La deja en una silla días",
+    "Solo dobla lo que se arruga"
+   ]
+  },
+  {
+   "id": "man07",
+   "tipo": "escala",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "Del 1 al 10, ¿cuánto le pone nervioso a {nombre} esperar en una cola larga?",
+   "min_etiqueta": "Se lo toma bien",
+   "max_etiqueta": "Se va sin comprar"
+  },
+  {
+   "id": "man08",
+   "tipo": "opciones",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} con los tickets y papeles del bolsillo?",
+   "opciones": [
+    "Los tira al momento",
+    "Se acumulan en un cajón",
+    "Aparecen en la lavadora",
+    "Los guarda por si acaso"
+   ]
+  },
+  {
+   "id": "man09",
+   "tipo": "opciones",
+   "categoria": "manias",
+   "nivel": 2,
+   "texto": "¿Qué le saca de quicio a {nombre} en un restaurante?",
+   "opciones": [
+    "Que tarden en tomar nota",
+    "Que la mesa esté pegajosa",
+    "Que la música esté altísima",
+    "Que traigan los platos a destiempo"
+   ]
+  },
+  {
+   "id": "man10",
+   "tipo": "esto_o_aquello",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "¿Cómo ve {nombre} los vídeos largos?",
+   "opciones": [
+    "A velocidad normal",
+    "Acelerados"
+   ]
+  },
+  {
+   "id": "man11",
+   "tipo": "opciones",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "¿Cómo es {nombre} con la puntualidad?",
+   "opciones": [
+    "Llega siempre antes",
+    "Clavado a la hora",
+    "Cinco minutos tarde de forma crónica",
+    "Depende muchísimo del plan"
+   ]
+  },
+  {
+   "id": "man12",
+   "tipo": "opciones",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} con el mando de la tele?",
+   "opciones": [
+    "Lo deja siempre en el mismo sitio",
+    "Lo pierde a diario",
+    "Lo lleva encima por la casa",
+    "Casi no lo usa"
+   ]
+  },
+  {
+   "id": "man13",
+   "tipo": "escala",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "Del 1 al 10, ¿cuánto necesita {nombre} que la cama esté hecha para estar a gusto?",
+   "min_etiqueta": "Le da igual",
+   "max_etiqueta": "Es innegociable"
+  },
+  {
+   "id": "man14",
+   "tipo": "opciones",
+   "categoria": "manias",
+   "nivel": 2,
+   "texto": "¿Cómo reacciona {nombre} si alguien le cambia algo de sitio?",
+   "opciones": [
+    "Lo devuelve a su sitio al instante",
+    "Pregunta quién ha sido",
+    "Se adapta sin más",
+    "Tarda días en darse cuenta"
+   ]
+  },
+  {
+   "id": "man15",
+   "tipo": "opciones",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "¿Cómo abre {nombre} un paquete nuevo?",
+   "opciones": [
+    "Con cuidado, guardando la caja",
+    "Rompiéndolo todo",
+    "Buscando tijeras diez minutos",
+    "Con los dientes"
+   ]
+  },
+  {
+   "id": "man16",
+   "tipo": "esto_o_aquello",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "¿Dónde deja {nombre} la ropa que ya ha usado pero no está sucia?",
+   "opciones": [
+    "En la silla",
+    "De vuelta al armario"
+   ]
+  },
+  {
+   "id": "man17",
+   "tipo": "opciones",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "¿Cómo es {nombre} con los cables y cargadores?",
+   "opciones": [
+    "Todos enrollados y ordenados",
+    "Un nudo gigante en un cajón",
+    "Repartidos por la casa",
+    "Siempre le falta uno"
+   ]
+  },
+  {
+   "id": "man18",
+   "tipo": "escala",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "Del 1 al 10, ¿cuánto le molesta a {nombre} que le hablen mientras ve algo?",
+   "min_etiqueta": "Nada",
+   "max_etiqueta": "Pausa y mirada seria"
+  },
+  {
+   "id": "man19",
+   "tipo": "opciones",
+   "categoria": "manias",
+   "nivel": 2,
+   "texto": "¿Qué costumbre suya reconoce {nombre} que es un poco rara?",
+   "opciones": [
+    "Ordenar cosas por colores",
+    "Hablar solo en voz alta",
+    "Contar escalones o baldosas",
+    "Releer mensajes antes de enviarlos"
+   ]
+  },
+  {
+   "id": "man20",
+   "tipo": "opciones",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "¿Cómo lleva {nombre} la batería del móvil?",
+   "opciones": [
+    "Siempre por encima del 80%",
+    "Vive en el 15%",
+    "Carga solo de noche",
+    "Lleva batería externa a todas partes"
+   ]
+  },
+  {
+   "id": "man21",
+   "tipo": "opciones",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} si encuentra un hilo suelto en su ropa?",
+   "opciones": [
+    "Tira de él",
+    "Lo corta con cuidado",
+    "Lo ignora",
+    "Le da vueltas hasta que se le olvida"
+   ]
+  },
+  {
+   "id": "man22",
+   "tipo": "esto_o_aquello",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "¿Cómo es {nombre} con las listas?",
+   "opciones": [
+    "Hace listas de todo",
+    "Lo lleva todo en la cabeza"
+   ]
+  },
+  {
+   "id": "man23",
+   "tipo": "opciones",
+   "categoria": "manias",
+   "nivel": 2,
+   "texto": "¿Qué hace {nombre} cuando algo le sale mal a la primera?",
+   "opciones": [
+    "Lo repite hasta que sale",
+    "Lo deja y vuelve luego",
+    "Busca otra forma de hacerlo",
+    "Pide ayuda enseguida"
+   ]
+  },
+  {
+   "id": "man24",
+   "tipo": "opciones",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "¿Cómo usa {nombre} las pestañas del navegador?",
+   "opciones": [
+    "Dos o tres como mucho",
+    "Cuarenta abiertas",
+    "Las cierra todas cada noche",
+    "No tiene ni idea de cuántas hay"
+   ]
+  },
+  {
+   "id": "man25",
+   "tipo": "escala",
+   "categoria": "manias",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cuánto le cuesta a {nombre} tirar algo que ya no usa?",
+   "min_etiqueta": "Lo tira sin pensar",
+   "max_etiqueta": "Lo guarda por si acaso"
+  },
+  {
+   "id": "man26",
+   "tipo": "opciones",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "¿Cómo come {nombre} las palomitas?",
+   "opciones": [
+    "De una en una",
+    "A puñados",
+    "Solo al principio de la peli",
+    "Se las acaba antes de que empiece"
+   ]
+  },
+  {
+   "id": "man27",
+   "tipo": "opciones",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} si le suena un número desconocido?",
+   "opciones": [
+    "Lo coge siempre",
+    "No lo coge nunca",
+    "Lo busca en internet",
+    "Espera a ver si deja mensaje"
+   ]
+  },
+  {
+   "id": "man28",
+   "tipo": "esto_o_aquello",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "¿Cómo escribe {nombre} los mensajes?",
+   "opciones": [
+    "Mensajes largos y seguidos",
+    "Audios"
+   ]
+  },
+  {
+   "id": "man29",
+   "tipo": "opciones",
+   "categoria": "manias",
+   "nivel": 2,
+   "texto": "¿Qué repite {nombre} sin darse cuenta cuando está concentrado?",
+   "opciones": [
+    "Mover la pierna",
+    "Morderse el labio",
+    "Tamborilear con los dedos",
+    "Hacer ruiditos con el boli"
+   ]
+  },
+  {
+   "id": "man30",
+   "tipo": "opciones",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "¿Cómo coloca {nombre} las cosas en la nevera?",
+   "opciones": [
+    "Cada cosa en su balda",
+    "Donde quepa",
+    "Con las caducidades a la vista",
+    "No la coloca, la vacía"
+   ]
+  },
+  {
+   "id": "man31",
+   "tipo": "escala",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "Del 1 al 10, ¿cuánto le incomoda a {nombre} el silencio en una conversación?",
+   "min_etiqueta": "Lo disfruta",
+   "max_etiqueta": "Tiene que llenarlo"
+  },
+  {
+   "id": "man32",
+   "tipo": "opciones",
+   "categoria": "manias",
+   "nivel": 2,
+   "texto": "¿Qué hace {nombre} antes de salir de casa?",
+   "opciones": [
+    "Comprobar dos veces que lleva todo",
+    "Volver a entrar por algo olvidado",
+    "Salir corriendo sin mirar",
+    "Repasar en voz alta la lista mental"
+   ]
+  },
+  {
+   "id": "man33",
+   "tipo": "opciones",
+   "categoria": "manias",
+   "nivel": 1,
+   "texto": "¿Cómo lee {nombre} un menú largo?",
+   "opciones": [
+    "Entero y con calma",
+    "Va directo a lo que siempre pide",
+    "Mira lo que piden los demás",
+    "Pide recomendación"
+   ]
+  },
+  {
+   "id": "vid01",
+   "tipo": "opciones",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "¿Cómo empieza {nombre} un lunes cualquiera?",
+   "opciones": [
+    "Con prisa y sin desayunar",
+    "Con calma y café",
+    "Mirando el móvil en la cama",
+    "Poniendo música para animarse"
+   ]
+  },
+  {
+   "id": "vid02",
+   "tipo": "escala",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "Del 1 al 10, ¿cuánto rinde {nombre} antes de las diez de la mañana?",
+   "min_etiqueta": "Cero",
+   "max_etiqueta": "Su mejor momento"
+  },
+  {
+   "id": "vid03",
+   "tipo": "opciones",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} cuando tiene veinte minutos muertos?",
+   "opciones": [
+    "Mira el móvil",
+    "Adelanta algo pendiente",
+    "Se queda mirando al infinito",
+    "Habla con quien tenga al lado"
+   ]
+  },
+  {
+   "id": "vid04",
+   "tipo": "esto_o_aquello",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "¿Cómo prefiere moverse {nombre} por la ciudad?",
+   "opciones": [
+    "Andando",
+    "En transporte"
+   ]
+  },
+  {
+   "id": "vid05",
+   "tipo": "opciones",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "¿Cómo hace {nombre} la compra?",
+   "opciones": [
+    "Con lista cerrada",
+    "A ojo por los pasillos",
+    "Online y a domicilio",
+    "Poco a poco, casi a diario"
+   ]
+  },
+  {
+   "id": "vid06",
+   "tipo": "opciones",
+   "categoria": "vida_diaria",
+   "nivel": 2,
+   "texto": "¿Qué tarea de casa deja {nombre} siempre para el final?",
+   "opciones": [
+    "Planchar",
+    "Limpiar el baño",
+    "Fregar los cacharros",
+    "Ordenar los papeles"
+   ]
+  },
+  {
+   "id": "vid07",
+   "tipo": "escala",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "Del 1 al 10, ¿cuánto le cuesta a {nombre} irse a dormir a una hora razonable?",
+   "min_etiqueta": "Nada, cae pronto",
+   "max_etiqueta": "Siempre se le va la hora"
+  },
+  {
+   "id": "vid08",
+   "tipo": "opciones",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "¿Cómo organiza {nombre} su semana?",
+   "opciones": [
+    "Con calendario y recordatorios",
+    "Con una libreta",
+    "Con la memoria y suerte",
+    "Día a día, sin planes"
+   ]
+  },
+  {
+   "id": "vid09",
+   "tipo": "opciones",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} en el ascensor con un vecino?",
+   "opciones": [
+    "Habla del tiempo",
+    "Saluda y mira el móvil",
+    "Pregunta algo concreto",
+    "Silencio incómodo"
+   ]
+  },
+  {
+   "id": "vid10",
+   "tipo": "esto_o_aquello",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "¿Qué prefiere {nombre} un día de descanso?",
+   "opciones": [
+    "Tenerlo todo planeado",
+    "No decidir nada hasta que llegue"
+   ]
+  },
+  {
+   "id": "vid11",
+   "tipo": "opciones",
+   "categoria": "vida_diaria",
+   "nivel": 2,
+   "texto": "¿Cómo lleva {nombre} los recados pendientes?",
+   "opciones": [
+    "Los hace todos de golpe un día",
+    "Los va soltando poco a poco",
+    "Los acumula semanas",
+    "Los reparte entre varias personas"
+   ]
+  },
+  {
+   "id": "vid12",
+   "tipo": "opciones",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} cuando llueve y no tiene paraguas?",
+   "opciones": [
+    "Corre",
+    "Se refugia hasta que pare",
+    "Anda como si nada",
+    "Compra uno al primer sitio"
+   ]
+  },
+  {
+   "id": "vid13",
+   "tipo": "escala",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "Del 1 al 10, ¿cuánto disfruta {nombre} de un día entero sin planes?",
+   "min_etiqueta": "Se agobia",
+   "max_etiqueta": "Es su gloria"
+  },
+  {
+   "id": "vid14",
+   "tipo": "opciones",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "¿Dónde se concentra mejor {nombre}?",
+   "opciones": [
+    "En casa en silencio",
+    "En una cafetería con ruido",
+    "En una biblioteca",
+    "Con música en los cascos"
+   ]
+  },
+  {
+   "id": "vid15",
+   "tipo": "opciones",
+   "categoria": "vida_diaria",
+   "nivel": 2,
+   "texto": "¿Cómo reacciona {nombre} cuando se le acumulan cosas?",
+   "opciones": [
+    "Hace una lista y ataca",
+    "Se bloquea un rato",
+    "Pide ayuda",
+    "Empieza por lo más fácil"
+   ]
+  },
+  {
+   "id": "vid16",
+   "tipo": "esto_o_aquello",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "¿Cómo es {nombre} por las mañanas?",
+   "opciones": [
+    "Despierta hablando",
+    "Necesita media hora de silencio"
+   ]
+  },
+  {
+   "id": "vid17",
+   "tipo": "opciones",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} mientras espera a que hierva el agua?",
+   "opciones": [
+    "Recoge algo de la cocina",
+    "Mira el móvil",
+    "Se queda mirando la olla",
+    "Se va y se le olvida"
+   ]
+  },
+  {
+   "id": "vid18",
+   "tipo": "opciones",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "¿Cómo se viste {nombre} un día normal?",
+   "opciones": [
+    "Lo primero que pilla",
+    "Lo deja pensado la noche antes",
+    "Tarda y se cambia varias veces",
+    "Tiene un uniforme propio"
+   ]
+  },
+  {
+   "id": "vid19",
+   "tipo": "escala",
+   "categoria": "vida_diaria",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cuánto le afecta a {nombre} dormir mal una noche?",
+   "min_etiqueta": "Ni se nota",
+   "max_etiqueta": "Le cambia el día entero"
+  },
+  {
+   "id": "vid20",
+   "tipo": "opciones",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} con el correo que llega a casa?",
+   "opciones": [
+    "Lo abre al momento",
+    "Lo deja en la entrada días",
+    "Lo tira casi todo",
+    "Lo guarda por si acaso"
+   ]
+  },
+  {
+   "id": "vid21",
+   "tipo": "opciones",
+   "categoria": "vida_diaria",
+   "nivel": 2,
+   "texto": "¿Cómo se despide {nombre} de una reunión que se alarga?",
+   "opciones": [
+    "Mira el reloj disimuladamente",
+    "Lo dice directamente",
+    "Aguanta hasta el final",
+    "Busca una excusa"
+   ]
+  },
+  {
+   "id": "vid22",
+   "tipo": "opciones",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} cuando llega a un sitio demasiado pronto?",
+   "opciones": [
+    "Da una vuelta",
+    "Espera en la puerta",
+    "Entra igualmente",
+    "Se sienta a tomar algo"
+   ]
+  },
+  {
+   "id": "vid23",
+   "tipo": "esto_o_aquello",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "¿Qué prefiere {nombre} en casa?",
+   "opciones": [
+    "Luz encendida por todas partes",
+    "Luces bajitas"
+   ]
+  },
+  {
+   "id": "vid24",
+   "tipo": "opciones",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "¿Cómo es {nombre} con las llaves y la cartera?",
+   "opciones": [
+    "Siempre en el mismo bolsillo",
+    "Las busca cada mañana",
+    "Las deja en un cuenco",
+    "Las ha perdido más de una vez"
+   ]
+  },
+  {
+   "id": "vid25",
+   "tipo": "opciones",
+   "categoria": "vida_diaria",
+   "nivel": 2,
+   "texto": "¿Qué hace {nombre} cuando el día le ha ido torcido?",
+   "opciones": [
+    "Lo cuenta nada más llegar",
+    "Necesita un rato a solas",
+    "Se distrae con algo",
+    "Se acuesta pronto"
+   ]
+  },
+  {
+   "id": "vid26",
+   "tipo": "escala",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "Del 1 al 10, ¿cuánto le gusta a {nombre} tener la casa recogida?",
+   "min_etiqueta": "Vive bien en el caos",
+   "max_etiqueta": "Todo en su sitio"
+  },
+  {
+   "id": "vid27",
+   "tipo": "opciones",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "¿Cómo responde {nombre} a un mensaje que no sabe contestar?",
+   "opciones": [
+    "Al momento y como sea",
+    "Lo deja en visto y luego se le olvida",
+    "Se lo piensa horas",
+    "Llama por teléfono"
+   ]
+  },
+  {
+   "id": "vid28",
+   "tipo": "opciones",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} en una sala de espera?",
+   "opciones": [
+    "Mira a la gente",
+    "Lee lo que haya",
+    "Móvil sin parar",
+    "Se pone nervioso"
+   ]
+  },
+  {
+   "id": "vid29",
+   "tipo": "esto_o_aquello",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "¿Cómo le gusta a {nombre} la temperatura de casa?",
+   "opciones": [
+    "Calentita",
+    "Fresquita"
+   ]
+  },
+  {
+   "id": "vid30",
+   "tipo": "opciones",
+   "categoria": "vida_diaria",
+   "nivel": 2,
+   "texto": "¿Qué le da más pereza a {nombre} de toda la semana?",
+   "opciones": [
+    "Las mañanas de lunes",
+    "Las tardes de domingo",
+    "Los miércoles sin sentido",
+    "Nada, lleva bien la rutina"
+   ]
+  },
+  {
+   "id": "vid31",
+   "tipo": "opciones",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "¿Cómo ve {nombre} las series en casa?",
+   "opciones": [
+    "Con subtítulos siempre",
+    "Sin subtítulos",
+    "Con el móvil en la mano",
+    "Se duerme a mitad"
+   ]
+  },
+  {
+   "id": "vid32",
+   "tipo": "escala",
+   "categoria": "vida_diaria",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cuánto necesita {nombre} un rato a solas cada día?",
+   "min_etiqueta": "Nada",
+   "max_etiqueta": "Es imprescindible"
+  },
+  {
+   "id": "vid33",
+   "tipo": "opciones",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} el primer día de vacaciones?",
+   "opciones": [
+    "Dormir hasta tarde",
+    "Salir a hacer algo ya",
+    "Ordenar y dejar todo listo",
+    "No hacer absolutamente nada"
+   ]
+  },
+  {
+   "id": "vid34",
+   "tipo": "opciones",
+   "categoria": "vida_diaria",
+   "nivel": 1,
+   "texto": "¿Cómo se toma {nombre} que le cambien un plan a última hora?",
+   "opciones": [
+    "Fatal, ya se había hecho a la idea",
+    "Se alivia en secreto",
+    "Le da igual",
+    "Propone otra cosa al momento"
+   ]
+  },
+  {
+   "id": "qui01",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 1,
+   "texto": "Si {nombre} se encontrara una cartera llena en la calle, ¿qué haría?",
+   "opciones": [
+    "Llevarla a la policía",
+    "Buscar al dueño por su cuenta",
+    "Dejarla donde está",
+    "Preguntar en los bares de alrededor"
+   ]
+  },
+  {
+   "id": "qui02",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 1,
+   "texto": "Si a {nombre} le regalaran un día entero sin obligaciones, ¿qué haría primero?",
+   "opciones": [
+    "Dormir",
+    "Viajar a algún sitio cerca",
+    "Ver a gente que echa de menos",
+    "Hacer algo que siempre pospone"
+   ]
+  },
+  {
+   "id": "qui03",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 2,
+   "texto": "Si {nombre} pudiera cambiar de oficio un año sin consecuencias, ¿qué probaría?",
+   "opciones": [
+    "Algo creativo",
+    "Algo al aire libre",
+    "Algo con gente",
+    "Algo tranquilo y solitario"
+   ]
+  },
+  {
+   "id": "qui04",
+   "tipo": "esto_o_aquello",
+   "categoria": "que_harias_si",
+   "nivel": 1,
+   "texto": "Si {nombre} tuviera que elegir un superpoder:",
+   "opciones": [
+    "Volar",
+    "Ser invisible"
+   ]
+  },
+  {
+   "id": "qui05",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 1,
+   "texto": "Si se fuera la luz toda la noche, ¿qué haría {nombre}?",
+   "opciones": [
+    "Velas y charla",
+    "Dormirse pronto",
+    "Salir a la calle a ver qué pasa",
+    "Buscar una linterna y seguir con lo suyo"
+   ]
+  },
+  {
+   "id": "qui06",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 2,
+   "texto": "Si {nombre} se quedara atrapado en un ascensor una hora, ¿cómo lo llevaría?",
+   "opciones": [
+    "Con calma total",
+    "Haciendo bromas",
+    "Bastante nervioso",
+    "Intentando arreglarlo"
+   ]
+  },
+  {
+   "id": "qui07",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 1,
+   "texto": "Si {nombre} tuviera que vivir un mes en otra ciudad, ¿cuál elegiría?",
+   "opciones": [
+    "Una grande y con mucha vida",
+    "Una costera y pequeña",
+    "Una de montaña",
+    "Una del extranjero"
+   ]
+  },
+  {
+   "id": "qui08",
+   "tipo": "escala",
+   "categoria": "que_harias_si",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cómo de capaz sería {nombre} de vivir un mes sin móvil?",
+   "min_etiqueta": "Imposible",
+   "max_etiqueta": "Encantado"
+  },
+  {
+   "id": "qui09",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 1,
+   "texto": "Si {nombre} se viera en la tele por casualidad, ¿qué haría?",
+   "opciones": [
+    "Mandarlo a todo el mundo",
+    "Morirse de vergüenza",
+    "Guardarlo en secreto",
+    "Verlo cien veces"
+   ]
+  },
+  {
+   "id": "qui10",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 2,
+   "texto": "Si {nombre} pudiera hablar con su yo de hace diez años, ¿qué le diría?",
+   "opciones": [
+    "Que se relaje",
+    "Que se atreva más",
+    "Que cuide ciertas amistades",
+    "Que todo va a ir bien"
+   ]
+  },
+  {
+   "id": "qui11",
+   "tipo": "esto_o_aquello",
+   "categoria": "que_harias_si",
+   "nivel": 2,
+   "texto": "Si {nombre} pudiera saberlo:",
+   "opciones": [
+    "Cómo será su vida dentro de diez años",
+    "Mejor no saberlo"
+   ]
+  },
+  {
+   "id": "qui12",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 1,
+   "texto": "Si {nombre} tuviera que cantar en un karaoke obligatoriamente, ¿qué elegiría?",
+   "opciones": [
+    "Un temazo de los 80",
+    "Algo lento y dramático",
+    "Una canción de verano",
+    "La que sepa entera"
+   ]
+  },
+  {
+   "id": "qui13",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 1,
+   "texto": "Si {nombre} se perdiera en una ciudad desconocida sin batería, ¿qué haría?",
+   "opciones": [
+    "Preguntar a alguien",
+    "Buscar una parada de metro",
+    "Andar hasta reconocer algo",
+    "Entrar en un bar a pedir ayuda"
+   ]
+  },
+  {
+   "id": "qui14",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 2,
+   "texto": "Si {nombre} pudiera eliminar una tarea de su vida para siempre, ¿cuál sería?",
+   "opciones": [
+    "Planchar",
+    "Las gestiones y papeleo",
+    "Los desplazamientos",
+    "Cocinar a diario"
+   ]
+  },
+  {
+   "id": "qui15",
+   "tipo": "escala",
+   "categoria": "que_harias_si",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cómo de probable es que {nombre} se apunte a un plan absurdo de madrugada?",
+   "min_etiqueta": "Jamás",
+   "max_etiqueta": "El primero"
+  },
+  {
+   "id": "qui16",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 1,
+   "texto": "Si {nombre} encontrara una puerta secreta en su casa, ¿qué haría?",
+   "opciones": [
+    "Abrirla al momento",
+    "Llamar a alguien antes",
+    "Investigar por fuera primero",
+    "Fingir que no la ha visto"
+   ]
+  },
+  {
+   "id": "qui17",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 2,
+   "texto": "Si {nombre} tuviera que dar una charla ante 200 personas, ¿cómo iría?",
+   "opciones": [
+    "Lo pasaría fatal",
+    "Lo prepararía mil veces",
+    "Improvisaría y saldría bien",
+    "Diría que no directamente"
+   ]
+  },
+  {
+   "id": "qui18",
+   "tipo": "esto_o_aquello",
+   "categoria": "que_harias_si",
+   "nivel": 1,
+   "texto": "Si {nombre} tuviera que elegir para siempre:",
+   "opciones": [
+    "No volver a ver series",
+    "No volver a escuchar música"
+   ]
+  },
+  {
+   "id": "qui19",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 1,
+   "texto": "Si {nombre} pudiera tener un animal poco común en casa, ¿cuál sería?",
+   "opciones": [
+    "Un búho",
+    "Un erizo",
+    "Una cabra enana",
+    "Ninguno, con los de siempre basta"
+   ]
+  },
+  {
+   "id": "qui20",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 3,
+   "texto": "Si {nombre} tuviera que mudarse lejos mañana, ¿qué le costaría más dejar?",
+   "opciones": [
+    "La gente",
+    "Su casa y sus rincones",
+    "Sus rutinas",
+    "Su sitio favorito del barrio"
+   ]
+  },
+  {
+   "id": "qui21",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 1,
+   "texto": "Si a {nombre} le tocara organizar una fiesta sorpresa, ¿cómo saldría?",
+   "opciones": [
+    "Perfecta",
+    "Se le escaparía el secreto",
+    "La organizaría otro al final",
+    "Sencilla pero muy bien pensada"
+   ]
+  },
+  {
+   "id": "qui22",
+   "tipo": "escala",
+   "categoria": "que_harias_si",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cómo de bien se le daría a {nombre} vivir solo en el campo un mes?",
+   "min_etiqueta": "Fatal",
+   "max_etiqueta": "De maravilla"
+  },
+  {
+   "id": "qui23",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 2,
+   "texto": "Si {nombre} pudiera cenar con cualquier persona viva, ¿a quién elegiría?",
+   "opciones": [
+    "Alguien que admira de su oficio",
+    "Un artista o músico",
+    "Alguien de su familia que ve poco",
+    "Una persona famosa por pura curiosidad"
+   ]
+  },
+  {
+   "id": "qui24",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 1,
+   "texto": "Si {nombre} tuviera que llevarse solo tres cosas a una isla, ¿qué sería lo tercero?",
+   "opciones": [
+    "Un libro enorme",
+    "Una libreta y un boli",
+    "Unos auriculares",
+    "Una buena manta"
+   ]
+  },
+  {
+   "id": "qui25",
+   "tipo": "esto_o_aquello",
+   "categoria": "que_harias_si",
+   "nivel": 2,
+   "texto": "Si {nombre} tuviera que elegir:",
+   "opciones": [
+    "Trabajar menos y ganar menos",
+    "Ganar más y tener menos tiempo"
+   ]
+  },
+  {
+   "id": "qui26",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 1,
+   "texto": "Si a {nombre} le invitan a un plan que no le apetece nada, ¿qué hace?",
+   "opciones": [
+    "Dice que no sin rodeos",
+    "Inventa una excusa",
+    "Va igualmente",
+    "Lo deja para otro día"
+   ]
+  },
+  {
+   "id": "qui27",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 3,
+   "texto": "Si {nombre} pudiera recuperar un día concreto de su vida, ¿cómo sería?",
+   "opciones": [
+    "Uno de risas con gente querida",
+    "Uno normal y tranquilo",
+    "Uno de un viaje",
+    "Uno con alguien que ya no está cerca"
+   ]
+  },
+  {
+   "id": "qui28",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 1,
+   "texto": "Si {nombre} se despertara convertido en otra persona un día, ¿qué haría?",
+   "opciones": [
+    "Probar su trabajo",
+    "Ver cómo le trata la gente",
+    "Esconderse hasta que pase",
+    "Hacer una locura sin consecuencias"
+   ]
+  },
+  {
+   "id": "qui29",
+   "tipo": "escala",
+   "categoria": "que_harias_si",
+   "nivel": 1,
+   "texto": "Del 1 al 10, ¿cómo de aventurero sería {nombre} con un deporte de riesgo?",
+   "min_etiqueta": "Ni loco",
+   "max_etiqueta": "Se tira el primero"
+  },
+  {
+   "id": "qui30",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 2,
+   "texto": "Si {nombre} tuviera que elegir cómo pasar su cumpleaños ideal:",
+   "opciones": [
+    "Cena grande con mucha gente",
+    "Algo pequeño con dos o tres personas",
+    "Un viaje corto",
+    "Sin celebrarlo"
+   ]
+  },
+  {
+   "id": "qui31",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 1,
+   "texto": "Si {nombre} pudiera dominar una habilidad al instante, ¿cuál sería?",
+   "opciones": [
+    "Tocar el piano",
+    "Hablar cinco idiomas",
+    "Cocinar como un profesional",
+    "Dibujar bien"
+   ]
+  },
+  {
+   "id": "qui32",
+   "tipo": "esto_o_aquello",
+   "categoria": "que_harias_si",
+   "nivel": 1,
+   "texto": "Si {nombre} tuviera que escoger un día para repetir eternamente:",
+   "opciones": [
+    "Un sábado de fiesta",
+    "Un domingo de tranquilidad"
+   ]
+  },
+  {
+   "id": "qui33",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 3,
+   "texto": "Si {nombre} supiera que no puede fallar, ¿qué intentaría?",
+   "opciones": [
+    "Montar algo suyo",
+    "Mudarse a otro país",
+    "Retomar algo que dejó",
+    "Decir algo que nunca ha dicho"
+   ]
+  },
+  {
+   "id": "qui34",
+   "tipo": "opciones",
+   "categoria": "que_harias_si",
+   "nivel": 1,
+   "texto": "Si {nombre} se encontrara a alguien famoso en el supermercado, ¿qué haría?",
+   "opciones": [
+    "Saludar con naturalidad",
+    "Hacer una foto disimulada",
+    "Ignorarlo",
+    "Contárselo a todo el mundo después"
+   ]
+  },
+  {
+   "id": "via01",
+   "tipo": "opciones",
+   "categoria": "viajes",
+   "nivel": 1,
+   "texto": "¿Cómo hace {nombre} la maleta?",
+   "opciones": [
+    "Días antes y con lista",
+    "La noche anterior",
+    "Media hora antes de salir",
+    "La hace otro y ya"
+   ]
+  },
+  {
+   "id": "via02",
+   "tipo": "esto_o_aquello",
+   "categoria": "viajes",
+   "nivel": 1,
+   "texto": "¿Qué prefiere {nombre} en un viaje?",
+   "opciones": [
+    "Tenerlo todo reservado",
+    "Ir improvisando"
+   ]
+  },
+  {
+   "id": "via03",
+   "tipo": "opciones",
+   "categoria": "viajes",
+   "nivel": 1,
+   "texto": "¿Qué es lo primero que busca {nombre} al llegar a una ciudad nueva?",
+   "opciones": [
+    "Dónde comer bien",
+    "El casco antiguo",
+    "Un mirador",
+    "Un mercado o tienda local"
+   ]
+  },
+  {
+   "id": "via04",
+   "tipo": "escala",
+   "categoria": "viajes",
+   "nivel": 1,
+   "texto": "Del 1 al 10, ¿cuánto le gusta a {nombre} andar durante un viaje?",
+   "min_etiqueta": "Lo mínimo",
+   "max_etiqueta": "Veinte kilómetros al día"
+  },
+  {
+   "id": "via05",
+   "tipo": "opciones",
+   "categoria": "viajes",
+   "nivel": 1,
+   "texto": "¿Qué asiento elige {nombre} en el avión?",
+   "opciones": [
+    "Ventanilla",
+    "Pasillo",
+    "El que toque",
+    "El que esté más cerca de la salida"
+   ]
+  },
+  {
+   "id": "via06",
+   "tipo": "opciones",
+   "categoria": "viajes",
+   "nivel": 1,
+   "texto": "¿Cómo llega {nombre} al aeropuerto?",
+   "opciones": [
+    "Con tres horas de margen",
+    "Con el tiempo justo",
+    "Corriendo",
+    "Depende del vuelo"
+   ]
+  },
+  {
+   "id": "via07",
+   "tipo": "opciones",
+   "categoria": "viajes",
+   "nivel": 2,
+   "texto": "¿Qué tipo de viaje le deja mejor recuerdo a {nombre}?",
+   "opciones": [
+    "Uno de descanso total",
+    "Uno de ver mil cosas",
+    "Uno con mucha gente",
+    "Uno sin plan ninguno"
+   ]
+  },
+  {
+   "id": "via08",
+   "tipo": "esto_o_aquello",
+   "categoria": "viajes",
+   "nivel": 1,
+   "texto": "¿Qué destino elegiría {nombre} mañana?",
+   "opciones": [
+    "Una isla",
+    "Una gran capital"
+   ]
+  },
+  {
+   "id": "via09",
+   "tipo": "opciones",
+   "categoria": "viajes",
+   "nivel": 1,
+   "texto": "¿Qué souvenir se trae {nombre} siempre?",
+   "opciones": [
+    "Un imán",
+    "Algo de comer",
+    "Una foto y nada más",
+    "Algo útil del día a día"
+   ]
+  },
+  {
+   "id": "via10",
+   "tipo": "opciones",
+   "categoria": "viajes",
+   "nivel": 1,
+   "texto": "¿Cómo se orienta {nombre} en un sitio nuevo?",
+   "opciones": [
+    "Con el mapa del móvil",
+    "Preguntando",
+    "A ojo y con intuición",
+    "Siguiendo a los demás"
+   ]
+  },
+  {
+   "id": "via11",
+   "tipo": "escala",
+   "categoria": "viajes",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cuánto disfruta {nombre} de un viaje largo en coche?",
+   "min_etiqueta": "Lo odia",
+   "max_etiqueta": "Es parte del viaje"
+  },
+  {
+   "id": "via12",
+   "tipo": "opciones",
+   "categoria": "viajes",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} en un viaje en tren de cuatro horas?",
+   "opciones": [
+    "Dormir",
+    "Mirar por la ventana",
+    "Serie o pódcast",
+    "Hablar con quien vaya al lado"
+   ]
+  },
+  {
+   "id": "via13",
+   "tipo": "opciones",
+   "categoria": "viajes",
+   "nivel": 2,
+   "texto": "¿Qué le estropea un viaje a {nombre}?",
+   "opciones": [
+    "Las aglomeraciones",
+    "El mal tiempo",
+    "Los horarios apretados",
+    "Dormir mal"
+   ]
+  },
+  {
+   "id": "via14",
+   "tipo": "opciones",
+   "categoria": "viajes",
+   "nivel": 1,
+   "texto": "¿Qué tipo de alojamiento prefiere {nombre}?",
+   "opciones": [
+    "Hotel con desayuno",
+    "Apartamento para ir a su aire",
+    "Casa rural",
+    "Lo más barato posible"
+   ]
+  },
+  {
+   "id": "via15",
+   "tipo": "esto_o_aquello",
+   "categoria": "viajes",
+   "nivel": 1,
+   "texto": "En vacaciones, ¿cómo se levanta {nombre}?",
+   "opciones": [
+    "Pronto para aprovechar",
+    "Tarde para descansar"
+   ]
+  },
+  {
+   "id": "via16",
+   "tipo": "opciones",
+   "categoria": "viajes",
+   "nivel": 1,
+   "texto": "¿Qué se le olvida siempre a {nombre} al hacer la maleta?",
+   "opciones": [
+    "El cargador",
+    "El cepillo de dientes",
+    "Algo de abrigo",
+    "Nada, no se le olvida nada"
+   ]
+  },
+  {
+   "id": "via17",
+   "tipo": "opciones",
+   "categoria": "viajes",
+   "nivel": 2,
+   "texto": "¿Qué viaje tiene {nombre} pendiente desde hace años?",
+   "opciones": [
+    "Uno de naturaleza lejos",
+    "Una ruta por Europa",
+    "Volver a un sitio que le marcó",
+    "Un sitio que nadie elegiría"
+   ]
+  },
+  {
+   "id": "via18",
+   "tipo": "escala",
+   "categoria": "viajes",
+   "nivel": 1,
+   "texto": "Del 1 al 10, ¿cuánto le gusta a {nombre} probar transporte local raro en un viaje?",
+   "min_etiqueta": "Prefiere taxi",
+   "max_etiqueta": "Cuanto más raro mejor"
+  },
+  {
+   "id": "via19",
+   "tipo": "opciones",
+   "categoria": "viajes",
+   "nivel": 1,
+   "texto": "¿Cuántas fotos hace {nombre} en un fin de semana fuera?",
+   "opciones": [
+    "Menos de veinte",
+    "Un centenar",
+    "Cientos",
+    "Ninguna, disfruta y ya"
+   ]
+  },
+  {
+   "id": "via20",
+   "tipo": "opciones",
+   "categoria": "viajes",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} si llueve todo el día de viaje?",
+   "opciones": [
+    "Museos",
+    "Se queda en el alojamiento",
+    "Sale igual con chubasquero",
+    "Busca un bar y se instala"
+   ]
+  },
+  {
+   "id": "via21",
+   "tipo": "esto_o_aquello",
+   "categoria": "viajes",
+   "nivel": 2,
+   "texto": "¿Qué prefiere {nombre}?",
+   "opciones": [
+    "Repetir un sitio que le encantó",
+    "Ir siempre a sitios nuevos"
+   ]
+  },
+  {
+   "id": "via22",
+   "tipo": "opciones",
+   "categoria": "viajes",
+   "nivel": 2,
+   "texto": "¿Con quién viaja mejor {nombre}?",
+   "opciones": [
+    "En pareja",
+    "Con un grupo grande",
+    "Con una sola amistad",
+    "Solo"
+   ]
+  },
+  {
+   "id": "via23",
+   "tipo": "opciones",
+   "categoria": "viajes",
+   "nivel": 1,
+   "texto": "¿Qué lleva {nombre} siempre en la mochila de mano?",
+   "opciones": [
+    "Agua",
+    "Algo de picar",
+    "Un libro",
+    "Cargador y auriculares"
+   ]
+  },
+  {
+   "id": "via24",
+   "tipo": "opciones",
+   "categoria": "viajes",
+   "nivel": 1,
+   "texto": "¿Cómo elige {nombre} dónde comer de viaje?",
+   "opciones": [
+    "Mirando opiniones",
+    "Donde haya gente local",
+    "Lo primero que pille",
+    "Lo que le hayan recomendado"
+   ]
+  },
+  {
+   "id": "via25",
+   "tipo": "escala",
+   "categoria": "viajes",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cuánto le gusta a {nombre} hablar con desconocidos de viaje?",
+   "min_etiqueta": "Nada",
+   "max_etiqueta": "Sale con amigos nuevos"
+  },
+  {
+   "id": "via26",
+   "tipo": "opciones",
+   "categoria": "viajes",
+   "nivel": 1,
+   "texto": "¿Qué tipo de excursión elegiría {nombre}?",
+   "opciones": [
+    "Una ruta de senderismo",
+    "Un paseo en barco",
+    "Una visita guiada",
+    "Un día de playa sin más"
+   ]
+  },
+  {
+   "id": "via27",
+   "tipo": "opciones",
+   "categoria": "viajes",
+   "nivel": 2,
+   "texto": "¿Qué recuerda mejor {nombre} de un viaje pasado un año?",
+   "opciones": [
+    "La comida",
+    "Las risas",
+    "Un paisaje concreto",
+    "Un imprevisto que salió bien"
+   ]
+  },
+  {
+   "id": "via28",
+   "tipo": "esto_o_aquello",
+   "categoria": "viajes",
+   "nivel": 1,
+   "texto": "¿Qué le apetece más a {nombre}?",
+   "opciones": [
+    "Un viaje con frío y nieve",
+    "Un viaje con calor y sol"
+   ]
+  },
+  {
+   "id": "via29",
+   "tipo": "opciones",
+   "categoria": "viajes",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} el último día de un viaje?",
+   "opciones": [
+    "Aprovechar hasta el último minuto",
+    "Recoger con calma",
+    "Repetir lo que más le gustó",
+    "Comprar lo que falta"
+   ]
+  },
+  {
+   "id": "via30",
+   "tipo": "opciones",
+   "categoria": "viajes",
+   "nivel": 2,
+   "texto": "¿Qué lugar de España le gustaría conocer mejor a {nombre}?",
+   "opciones": [
+    "El norte verde",
+    "Las islas",
+    "Algún pueblo del interior",
+    "Una ciudad del sur"
+   ]
+  },
+  {
+   "id": "via31",
+   "tipo": "opciones",
+   "categoria": "viajes",
+   "nivel": 1,
+   "texto": "¿Cómo lleva {nombre} los retrasos y cancelaciones?",
+   "opciones": [
+    "Con paciencia",
+    "Protestando",
+    "Buscando alternativas al momento",
+    "Se lo toma como parte del viaje"
+   ]
+  },
+  {
+   "id": "via32",
+   "tipo": "escala",
+   "categoria": "viajes",
+   "nivel": 1,
+   "texto": "Del 1 al 10, ¿cuánto planifica {nombre} un viaje antes de salir?",
+   "min_etiqueta": "Cero",
+   "max_etiqueta": "Hoja de cálculo"
+  },
+  {
+   "id": "via33",
+   "tipo": "opciones",
+   "categoria": "viajes",
+   "nivel": 3,
+   "texto": "¿Qué viaje cambiaría algo en {nombre} si lo hiciera?",
+   "opciones": [
+    "Irse solo un mes",
+    "Volver al sitio donde creció",
+    "Un viaje muy largo en tren",
+    "Uno sin móvil ni avisos"
+   ]
+  },
+  {
+   "id": "com01",
+   "tipo": "opciones",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "¿Qué pide {nombre} en un bar sin pensarlo?",
+   "opciones": [
+    "Una caña y una tapa",
+    "Un refresco",
+    "Un café",
+    "Lo que pidan los demás"
+   ]
+  },
+  {
+   "id": "com02",
+   "tipo": "esto_o_aquello",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "La tortilla de patatas de {nombre}:",
+   "opciones": [
+    "Con cebolla",
+    "Sin cebolla"
+   ]
+  },
+  {
+   "id": "com03",
+   "tipo": "opciones",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "¿Qué desayuna {nombre} entre semana?",
+   "opciones": [
+    "Café y tostada",
+    "Solo café",
+    "Algo dulce",
+    "Nada hasta media mañana"
+   ]
+  },
+  {
+   "id": "com04",
+   "tipo": "escala",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "Del 1 al 10, ¿cuánto picante aguanta {nombre}?",
+   "min_etiqueta": "Nada de nada",
+   "max_etiqueta": "Cuanto más mejor"
+  },
+  {
+   "id": "com05",
+   "tipo": "opciones",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} con las sobras de la cena?",
+   "opciones": [
+    "Táper para mañana",
+    "Se las acaba del tirón",
+    "Se quedan en la nevera semanas",
+    "Las tira sin mirar"
+   ]
+  },
+  {
+   "id": "com06",
+   "tipo": "opciones",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "¿Cómo cocina {nombre}?",
+   "opciones": [
+    "Siguiendo la receta al dedillo",
+    "A ojo y por instinto",
+    "Siempre los mismos cuatro platos",
+    "Lo justo para sobrevivir"
+   ]
+  },
+  {
+   "id": "com07",
+   "tipo": "esto_o_aquello",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "¿Qué prefiere {nombre} de postre?",
+   "opciones": [
+    "Algo de chocolate",
+    "Fruta"
+   ]
+  },
+  {
+   "id": "com08",
+   "tipo": "opciones",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "¿Qué plato pide {nombre} cuando no sabe qué pedir?",
+   "opciones": [
+    "Una ensalada",
+    "Algo de pasta",
+    "Carne con patatas",
+    "Lo que recomiende el camarero"
+   ]
+  },
+  {
+   "id": "com09",
+   "tipo": "escala",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "Del 1 al 10, ¿cuánto le gusta a {nombre} probar comida que no ha visto nunca?",
+   "min_etiqueta": "Prefiere lo de siempre",
+   "max_etiqueta": "Prueba lo que sea"
+  },
+  {
+   "id": "com10",
+   "tipo": "opciones",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "¿Qué hay siempre en la nevera de {nombre}?",
+   "opciones": [
+    "Yogures",
+    "Algo de queso",
+    "Verdura que se va a estropear",
+    "Bebida fresca"
+   ]
+  },
+  {
+   "id": "com11",
+   "tipo": "opciones",
+   "categoria": "comida",
+   "nivel": 2,
+   "texto": "¿Qué comida le recuerda a {nombre} a su casa de pequeño?",
+   "opciones": [
+    "Un guiso de cuchara",
+    "Un arroz",
+    "Un postre casero",
+    "Un bocadillo concreto"
+   ]
+  },
+  {
+   "id": "com12",
+   "tipo": "opciones",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "¿Cómo toma {nombre} el café?",
+   "opciones": [
+    "Solo",
+    "Con leche",
+    "Cortado",
+    "No toma café"
+   ]
+  },
+  {
+   "id": "com13",
+   "tipo": "esto_o_aquello",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "¿Qué elige {nombre} para cenar un viernes?",
+   "opciones": [
+    "Pizza",
+    "Sushi"
+   ]
+  },
+  {
+   "id": "com14",
+   "tipo": "opciones",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} si un plato no le gusta en un restaurante?",
+   "opciones": [
+    "Se lo come igual",
+    "Lo deja a medias",
+    "Lo dice al camarero",
+    "Pide otra cosa"
+   ]
+  },
+  {
+   "id": "com15",
+   "tipo": "opciones",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "¿Cómo pica {nombre} entre horas?",
+   "opciones": [
+    "Fruta",
+    "Frutos secos",
+    "Algo salado de bolsa",
+    "No pica entre horas"
+   ]
+  },
+  {
+   "id": "com16",
+   "tipo": "escala",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "Del 1 al 10, ¿cuánto disfruta {nombre} cocinando para otros?",
+   "min_etiqueta": "Prefiere no hacerlo",
+   "max_etiqueta": "Es su momento favorito"
+  },
+  {
+   "id": "com17",
+   "tipo": "opciones",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "¿Qué desayunaría {nombre} un domingo sin prisa?",
+   "opciones": [
+    "Churros",
+    "Tostada con tomate",
+    "Huevos y café",
+    "Dulce de bollería"
+   ]
+  },
+  {
+   "id": "com18",
+   "tipo": "opciones",
+   "categoria": "comida",
+   "nivel": 2,
+   "texto": "¿Qué comida odiaba {nombre} de pequeño y ahora le gusta?",
+   "opciones": [
+    "Las verduras verdes",
+    "El pescado",
+    "Las setas",
+    "Ninguna, sigue igual"
+   ]
+  },
+  {
+   "id": "com19",
+   "tipo": "esto_o_aquello",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "¿Cómo le gusta la pizza a {nombre}?",
+   "opciones": [
+    "Con piña",
+    "Sin piña jamás"
+   ]
+  },
+  {
+   "id": "com20",
+   "tipo": "opciones",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "¿Cómo se comporta {nombre} en un bufé libre?",
+   "opciones": [
+    "Se lo planifica por rondas",
+    "Lo llena todo a la primera",
+    "Repite solo lo que le gusta",
+    "Come poco y tranquilo"
+   ]
+  },
+  {
+   "id": "com21",
+   "tipo": "opciones",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} si se le quema la comida?",
+   "opciones": [
+    "La salva como sea",
+    "Pide algo a domicilio",
+    "Lo cuenta riéndose",
+    "Se come lo quemado igual"
+   ]
+  },
+  {
+   "id": "com22",
+   "tipo": "escala",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "Del 1 al 10, ¿cuánto le importa a {nombre} el pan en una comida?",
+   "min_etiqueta": "Puede prescindir",
+   "max_etiqueta": "Sin pan no hay comida"
+  },
+  {
+   "id": "com23",
+   "tipo": "opciones",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "¿Qué bebida pide {nombre} con la comida?",
+   "opciones": [
+    "Agua",
+    "Refresco",
+    "Cerveza",
+    "Vino"
+   ]
+  },
+  {
+   "id": "com24",
+   "tipo": "opciones",
+   "categoria": "comida",
+   "nivel": 2,
+   "texto": "¿Qué plato haría {nombre} para impresionar a alguien?",
+   "opciones": [
+    "Un arroz",
+    "Una carne al horno",
+    "Una pasta elaborada",
+    "Un postre espectacular"
+   ]
+  },
+  {
+   "id": "com25",
+   "tipo": "esto_o_aquello",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "¿Qué prefiere {nombre} un domingo?",
+   "opciones": [
+    "Comida en casa",
+    "Salir a comer fuera"
+   ]
+  },
+  {
+   "id": "com26",
+   "tipo": "opciones",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "¿Qué le pasa a {nombre} con las aceitunas?",
+   "opciones": [
+    "Se come hasta las de los demás",
+    "Solo las verdes",
+    "Solo las negras",
+    "No le gustan"
+   ]
+  },
+  {
+   "id": "com27",
+   "tipo": "opciones",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "¿Cómo come {nombre} un helado?",
+   "opciones": [
+    "Despacio y a cucharadas",
+    "A mordiscos",
+    "Lo deja derretirse a medias",
+    "En cucurucho siempre"
+   ]
+  },
+  {
+   "id": "com28",
+   "tipo": "opciones",
+   "categoria": "comida",
+   "nivel": 2,
+   "texto": "Si {nombre} tuviera que comer lo mismo un mes entero, ¿qué elegiría?",
+   "opciones": [
+    "Pasta",
+    "Arroz",
+    "Bocadillos",
+    "Ensaladas variadas"
+   ]
+  },
+  {
+   "id": "com29",
+   "tipo": "escala",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "Del 1 al 10, ¿cómo de goloso es {nombre}?",
+   "min_etiqueta": "Nada",
+   "max_etiqueta": "Muchísimo"
+  },
+  {
+   "id": "com30",
+   "tipo": "opciones",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} con la carta de un sitio nuevo?",
+   "opciones": [
+    "Pide lo más raro",
+    "Pide lo que siempre pide",
+    "Pide lo de la casa",
+    "Tarda veinte minutos en decidir"
+   ]
+  },
+  {
+   "id": "com31",
+   "tipo": "esto_o_aquello",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "Para {nombre}, la comida del mediodía es:",
+   "opciones": [
+    "Un momento sagrado",
+    "Algo rápido y ya"
+   ]
+  },
+  {
+   "id": "com32",
+   "tipo": "opciones",
+   "categoria": "comida",
+   "nivel": 1,
+   "texto": "¿Qué hace {nombre} cuando alguien cocina para él?",
+   "opciones": [
+    "Lo alaba todo",
+    "Pide la receta",
+    "Ayuda a recoger",
+    "Repite dos veces"
+   ]
+  },
+  {
+   "id": "com33",
+   "tipo": "opciones",
+   "categoria": "comida",
+   "nivel": 2,
+   "texto": "¿Qué cena {nombre} cuando está solo en casa?",
+   "opciones": [
+    "Algo rápido de sartén",
+    "Lo que sobre de la comida",
+    "Una tostada y ya",
+    "Se prepara algo en condiciones"
+   ]
+  },
+  {
+   "id": "rec01",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 2,
+   "texto": "¿Cómo era {nombre} en el colegio?",
+   "opciones": [
+    "De los callados",
+    "De los que hacían reír",
+    "De los aplicados",
+    "De los que iban a su bola"
+   ]
+  },
+  {
+   "id": "rec02",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 2,
+   "texto": "¿Qué asignatura se le daba mejor a {nombre}?",
+   "opciones": [
+    "Mates",
+    "Lengua",
+    "Educación física",
+    "Arte o música"
+   ]
+  },
+  {
+   "id": "rec03",
+   "tipo": "esto_o_aquello",
+   "categoria": "recuerdos",
+   "nivel": 1,
+   "texto": "De pequeño, {nombre} jugaba más:",
+   "opciones": [
+    "En la calle",
+    "En casa"
+   ]
+  },
+  {
+   "id": "rec04",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 2,
+   "texto": "¿Cuál era el plan favorito de {nombre} con su familia de pequeño?",
+   "opciones": [
+    "Las comidas largas",
+    "Los viajes en coche",
+    "Las tardes en casa de los abuelos",
+    "Las fiestas del pueblo"
+   ]
+  },
+  {
+   "id": "rec05",
+   "tipo": "escala",
+   "categoria": "recuerdos",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cuánto echa de menos {nombre} su época de estudiante?",
+   "min_etiqueta": "Nada",
+   "max_etiqueta": "Muchísimo"
+  },
+  {
+   "id": "rec06",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 2,
+   "texto": "¿Qué trasto guarda {nombre} desde hace años?",
+   "opciones": [
+    "Un peluche",
+    "Una entrada o un billete",
+    "Una camiseta vieja",
+    "Una carta o postal"
+   ]
+  },
+  {
+   "id": "rec07",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 1,
+   "texto": "¿Qué dibujos o programa veía {nombre} sin falta de pequeño?",
+   "opciones": [
+    "Dibujos animados de la tarde",
+    "Un concurso con la familia",
+    "Series juveniles",
+    "Lo que pusieran, daba igual"
+   ]
+  },
+  {
+   "id": "rec08",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 3,
+   "texto": "¿Qué momento de su vida describiría {nombre} como un antes y un después?",
+   "opciones": [
+    "Irse de casa",
+    "Empezar en un sitio nuevo",
+    "Conocer a cierta persona",
+    "Una decisión difícil que tomó"
+   ]
+  },
+  {
+   "id": "rec09",
+   "tipo": "esto_o_aquello",
+   "categoria": "recuerdos",
+   "nivel": 2,
+   "texto": "De adolescente, {nombre} era más:",
+   "opciones": [
+    "De grupo grande",
+    "De una o dos amistades"
+   ]
+  },
+  {
+   "id": "rec10",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 2,
+   "texto": "¿Qué primera vez recuerda mejor {nombre}?",
+   "opciones": [
+    "Su primer trabajo",
+    "Su primer viaje sin adultos",
+    "Su primer concierto",
+    "Su primera casa propia"
+   ]
+  },
+  {
+   "id": "rec11",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 1,
+   "texto": "¿Qué hacía {nombre} los veranos de pequeño?",
+   "opciones": [
+    "Pueblo",
+    "Playa",
+    "Quedarse en la ciudad",
+    "Campamentos"
+   ]
+  },
+  {
+   "id": "rec12",
+   "tipo": "escala",
+   "categoria": "recuerdos",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cuánto se parece {nombre} de hoy al de hace quince años?",
+   "min_etiqueta": "Otra persona",
+   "max_etiqueta": "Exactamente igual"
+  },
+  {
+   "id": "rec13",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 2,
+   "texto": "¿Qué canción le devuelve a {nombre} a una época concreta?",
+   "opciones": [
+    "Una de sus años de instituto",
+    "Una que sonaba en casa",
+    "Una de un viaje",
+    "Una de una noche concreta"
+   ]
+  },
+  {
+   "id": "rec14",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 2,
+   "texto": "¿Qué quería ser {nombre} de mayor cuando tenía ocho años?",
+   "opciones": [
+    "Algo relacionado con animales",
+    "Artista o músico",
+    "Alguien que ayuda a la gente",
+    "Cambiaba de idea cada semana"
+   ]
+  },
+  {
+   "id": "rec15",
+   "tipo": "esto_o_aquello",
+   "categoria": "recuerdos",
+   "nivel": 1,
+   "texto": "En las fotos antiguas, {nombre} sale:",
+   "opciones": [
+    "Posando y sonriendo",
+    "Escondiéndose"
+   ]
+  },
+  {
+   "id": "rec16",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 2,
+   "texto": "¿Qué travesura recuerda {nombre} de pequeño?",
+   "opciones": [
+    "Escaparse a algún sitio",
+    "Romper algo y callarse",
+    "Copiar en un examen",
+    "Era un angelito"
+   ]
+  },
+  {
+   "id": "rec17",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 3,
+   "texto": "¿De qué se siente más orgulloso {nombre} mirando atrás?",
+   "opciones": [
+    "De algo que superó",
+    "De alguien a quien ayudó",
+    "De algo que construyó",
+    "De haberse atrevido a cambiar"
+   ]
+  },
+  {
+   "id": "rec18",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 1,
+   "texto": "¿Qué olor le lleva a {nombre} directamente a su infancia?",
+   "opciones": [
+    "Comida en el horno",
+    "Césped recién cortado",
+    "Cloro de piscina",
+    "Un perfume concreto"
+   ]
+  },
+  {
+   "id": "rec19",
+   "tipo": "escala",
+   "categoria": "recuerdos",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cuánto le gusta a {nombre} ver fotos antiguas?",
+   "min_etiqueta": "Le da pereza",
+   "max_etiqueta": "Se pasa horas"
+  },
+  {
+   "id": "rec20",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 2,
+   "texto": "¿Cuál fue el mejor cumpleaños de {nombre}?",
+   "opciones": [
+    "Uno de pequeño con todos los amigos",
+    "Uno sorpresa",
+    "Uno muy tranquilo",
+    "Uno en un sitio especial"
+   ]
+  },
+  {
+   "id": "rec21",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 2,
+   "texto": "¿Qué habilidad tenía {nombre} de joven que ha perdido?",
+   "opciones": [
+    "Un instrumento",
+    "Un deporte",
+    "Un idioma",
+    "Dibujar"
+   ]
+  },
+  {
+   "id": "rec22",
+   "tipo": "esto_o_aquello",
+   "categoria": "recuerdos",
+   "nivel": 2,
+   "texto": "Si pudiera, {nombre} volvería a:",
+   "opciones": [
+    "Sus veinte años",
+    "Su infancia"
+   ]
+  },
+  {
+   "id": "rec23",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 2,
+   "texto": "¿Qué recuerdo tiene {nombre} de su primer día de trabajo?",
+   "opciones": [
+    "Nervios y despiste",
+    "Lo recuerda bien y le gustó",
+    "No recuerda nada",
+    "Alguien le trató muy bien"
+   ]
+  },
+  {
+   "id": "rec24",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 3,
+   "texto": "¿Qué consejo que le dieron hace años sigue usando {nombre}?",
+   "opciones": [
+    "Uno de su familia",
+    "Uno de un profesor",
+    "Uno de una amistad",
+    "Uno que leyó por ahí"
+   ]
+  },
+  {
+   "id": "rec25",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 1,
+   "texto": "¿Qué juego o juguete marcó la infancia de {nombre}?",
+   "opciones": [
+    "Una consola",
+    "Bicicleta o patines",
+    "Juegos de construir",
+    "Juegos de mesa en familia"
+   ]
+  },
+  {
+   "id": "rec26",
+   "tipo": "escala",
+   "categoria": "recuerdos",
+   "nivel": 3,
+   "texto": "Del 1 al 10, ¿cuánto le gusta a {nombre} hablar de su pasado?",
+   "min_etiqueta": "Nada",
+   "max_etiqueta": "Mucho"
+  },
+  {
+   "id": "rec27",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 2,
+   "texto": "¿Qué sitio de su infancia le gustaría volver a ver a {nombre}?",
+   "opciones": [
+    "Su colegio",
+    "La casa donde creció",
+    "El sitio de los veranos",
+    "Un parque o calle concreta"
+   ]
+  },
+  {
+   "id": "rec28",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 2,
+   "texto": "¿Cómo era {nombre} con los deberes?",
+   "opciones": [
+    "Los hacía nada más llegar",
+    "Los dejaba para el domingo por la noche",
+    "Los hacía en el autobús",
+    "Casi nunca los hacía"
+   ]
+  },
+  {
+   "id": "rec29",
+   "tipo": "esto_o_aquello",
+   "categoria": "recuerdos",
+   "nivel": 1,
+   "texto": "De pequeño, {nombre} era más:",
+   "opciones": [
+    "De montaña y campo",
+    "De ciudad"
+   ]
+  },
+  {
+   "id": "rec30",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 2,
+   "texto": "¿Qué recuerda {nombre} con más cariño de su primera casa propia?",
+   "opciones": [
+    "Lo pequeña que era",
+    "Las primeras cenas allí",
+    "Montar los muebles",
+    "La libertad de hacer lo que quisiera"
+   ]
+  },
+  {
+   "id": "rec31",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 3,
+   "texto": "¿Qué miedo de pequeño todavía reconoce {nombre} en sí mismo?",
+   "opciones": [
+    "A la oscuridad",
+    "A hablar en público",
+    "A quedarse atrás",
+    "A decepcionar a alguien"
+   ]
+  },
+  {
+   "id": "rec32",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 2,
+   "texto": "¿Qué película vio {nombre} mil veces de pequeño?",
+   "opciones": [
+    "Una de animación",
+    "Una de aventuras",
+    "Una comedia familiar",
+    "Una que grabaron en vídeo en casa"
+   ]
+  },
+  {
+   "id": "rec33",
+   "tipo": "opciones",
+   "categoria": "recuerdos",
+   "nivel": 2,
+   "texto": "¿Qué recuerdo de un verano concreto cuenta siempre {nombre}?",
+   "opciones": [
+    "Uno de una fiesta",
+    "Uno de un viaje",
+    "Uno de un susto que acabó bien",
+    "Uno de gente que conoció"
+   ]
+  },
+  {
+   "id": "sue01",
+   "tipo": "opciones",
+   "categoria": "suenos",
+   "nivel": 2,
+   "texto": "¿Dónde se ve {nombre} viviendo dentro de diez años?",
+   "opciones": [
+    "En una ciudad grande",
+    "En un pueblo",
+    "Junto al mar",
+    "En otro país"
+   ]
+  },
+  {
+   "id": "sue02",
+   "tipo": "opciones",
+   "categoria": "suenos",
+   "nivel": 2,
+   "texto": "¿Qué sueño tiene {nombre} que nunca ha contado del todo?",
+   "opciones": [
+    "Montar algo propio",
+    "Vivir fuera una temporada",
+    "Aprender algo artístico",
+    "Escribir o crear algo suyo"
+   ]
+  },
+  {
+   "id": "sue03",
+   "tipo": "esto_o_aquello",
+   "categoria": "suenos",
+   "nivel": 2,
+   "texto": "Para {nombre}, una vida lograda es más:",
+   "opciones": [
+    "Tranquila y estable",
+    "Intensa y llena de cambios"
+   ]
+  },
+  {
+   "id": "sue04",
+   "tipo": "escala",
+   "categoria": "suenos",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cuánto piensa {nombre} en el futuro?",
+   "min_etiqueta": "Vive el día",
+   "max_etiqueta": "Lo planea todo"
+  },
+  {
+   "id": "sue05",
+   "tipo": "opciones",
+   "categoria": "suenos",
+   "nivel": 2,
+   "texto": "¿Cómo sería la casa ideal de {nombre}?",
+   "opciones": [
+    "Pequeña y acogedora",
+    "Grande y luminosa",
+    "Con jardín o huerto",
+    "Un piso en el centro"
+   ]
+  },
+  {
+   "id": "sue06",
+   "tipo": "opciones",
+   "categoria": "suenos",
+   "nivel": 3,
+   "texto": "¿Qué le daría más miedo a {nombre} de cumplir un sueño grande?",
+   "opciones": [
+    "Que no sea lo que esperaba",
+    "No estar a la altura",
+    "Dejar cosas atrás",
+    "Que se acabe pronto"
+   ]
+  },
+  {
+   "id": "sue07",
+   "tipo": "opciones",
+   "categoria": "suenos",
+   "nivel": 2,
+   "texto": "Si {nombre} pudiera dedicar un año entero a algo, ¿a qué sería?",
+   "opciones": [
+    "Viajar",
+    "Aprender un oficio",
+    "Crear algo",
+    "Estar con los suyos"
+   ]
+  },
+  {
+   "id": "sue08",
+   "tipo": "esto_o_aquello",
+   "categoria": "suenos",
+   "nivel": 2,
+   "texto": "Puestos a elegir, {nombre} prefiere:",
+   "opciones": [
+    "Un trabajo que le apasione",
+    "Un trabajo que le deje vivir"
+   ]
+  },
+  {
+   "id": "sue09",
+   "tipo": "opciones",
+   "categoria": "suenos",
+   "nivel": 2,
+   "texto": "¿Qué proyecto tiene {nombre} en la cabeza desde hace tiempo?",
+   "opciones": [
+    "Uno de casa o reforma",
+    "Uno de estudiar algo",
+    "Uno de viajar lejos",
+    "Uno con otras personas"
+   ]
+  },
+  {
+   "id": "sue10",
+   "tipo": "escala",
+   "categoria": "suenos",
+   "nivel": 3,
+   "texto": "Del 1 al 10, ¿cómo de cerca se siente {nombre} de la vida que quiere?",
+   "min_etiqueta": "Muy lejos",
+   "max_etiqueta": "Ya está en ella"
+  },
+  {
+   "id": "sue11",
+   "tipo": "opciones",
+   "categoria": "suenos",
+   "nivel": 2,
+   "texto": "¿Qué le gustaría a {nombre} que dijeran de él dentro de veinte años?",
+   "opciones": [
+    "Que siempre estuvo ahí",
+    "Que hizo cosas interesantes",
+    "Que era divertido",
+    "Que fue fiel a lo suyo"
+   ]
+  },
+  {
+   "id": "sue12",
+   "tipo": "opciones",
+   "categoria": "suenos",
+   "nivel": 2,
+   "texto": "Si {nombre} pudiera jubilarse mañana, ¿qué haría?",
+   "opciones": [
+    "Viajar sin parar",
+    "Dedicarse a una afición",
+    "No hacer nada un tiempo",
+    "Seguiría trabajando en algo propio"
+   ]
+  },
+  {
+   "id": "sue13",
+   "tipo": "esto_o_aquello",
+   "categoria": "suenos",
+   "nivel": 2,
+   "texto": "{nombre} sueña más con:",
+   "opciones": [
+    "Tener tiempo",
+    "Tener aventuras"
+   ]
+  },
+  {
+   "id": "sue14",
+   "tipo": "opciones",
+   "categoria": "suenos",
+   "nivel": 3,
+   "texto": "¿Qué le frena a {nombre} cuando piensa en cambiar algo grande?",
+   "opciones": [
+    "La costumbre",
+    "El miedo a equivocarse",
+    "No saber por dónde empezar",
+    "Las personas que dependen de él"
+   ]
+  },
+  {
+   "id": "sue15",
+   "tipo": "opciones",
+   "categoria": "suenos",
+   "nivel": 1,
+   "texto": "¿Qué lujo pequeño le haría feliz a {nombre} cada día?",
+   "opciones": [
+    "Un buen café",
+    "Media hora de silencio",
+    "Un paseo sin prisa",
+    "Dormir lo que quiera"
+   ]
+  },
+  {
+   "id": "sue16",
+   "tipo": "escala",
+   "categoria": "suenos",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cómo de optimista es {nombre} con los próximos años?",
+   "min_etiqueta": "Poco",
+   "max_etiqueta": "Mucho"
+  },
+  {
+   "id": "sue17",
+   "tipo": "opciones",
+   "categoria": "suenos",
+   "nivel": 2,
+   "texto": "¿Qué aprendería {nombre} si tuviera un profesor particular gratis?",
+   "opciones": [
+    "Un idioma",
+    "Un instrumento",
+    "A cocinar de verdad",
+    "Algo técnico o manual"
+   ]
+  },
+  {
+   "id": "sue18",
+   "tipo": "opciones",
+   "categoria": "suenos",
+   "nivel": 2,
+   "texto": "¿Cómo imagina {nombre} un domingo perfecto dentro de diez años?",
+   "opciones": [
+    "Con mucha gente en casa",
+    "Fuera, en la naturaleza",
+    "Tranquilo y sin planes",
+    "Haciendo algo que le apasione"
+   ]
+  },
+  {
+   "id": "sue19",
+   "tipo": "esto_o_aquello",
+   "categoria": "suenos",
+   "nivel": 2,
+   "texto": "{nombre} elegiría:",
+   "opciones": [
+    "Hacer una cosa muy bien",
+    "Probar muchas cosas"
+   ]
+  },
+  {
+   "id": "sue20",
+   "tipo": "opciones",
+   "categoria": "suenos",
+   "nivel": 3,
+   "texto": "¿Qué parte de sí mismo le gustaría cambiar a {nombre}?",
+   "opciones": [
+    "Su impaciencia",
+    "Su tendencia a darle vueltas",
+    "Lo que le cuesta pedir ayuda",
+    "Su manera de decir que no"
+   ]
+  },
+  {
+   "id": "sue21",
+   "tipo": "opciones",
+   "categoria": "suenos",
+   "nivel": 1,
+   "texto": "Si {nombre} pudiera tener una habitación solo para él, ¿para qué sería?",
+   "opciones": [
+    "Un taller",
+    "Una sala de cine",
+    "Una biblioteca",
+    "Un cuarto para no hacer nada"
+   ]
+  },
+  {
+   "id": "sue22",
+   "tipo": "opciones",
+   "categoria": "suenos",
+   "nivel": 2,
+   "texto": "¿Qué le gustaría a {nombre} dejar aprendido a alguien?",
+   "opciones": [
+    "Algo que se le da bien",
+    "Una forma de ver la vida",
+    "Una receta o tradición",
+    "Una afición suya"
+   ]
+  },
+  {
+   "id": "sue23",
+   "tipo": "escala",
+   "categoria": "suenos",
+   "nivel": 3,
+   "texto": "Del 1 al 10, ¿cuánto le gusta a {nombre} hablar de sus planes antes de que pasen?",
+   "min_etiqueta": "Se lo calla",
+   "max_etiqueta": "Lo cuenta todo"
+  },
+  {
+   "id": "sue24",
+   "tipo": "opciones",
+   "categoria": "suenos",
+   "nivel": 2,
+   "texto": "¿Qué haría {nombre} si tuviera un año sabático?",
+   "opciones": [
+    "Un viaje largo",
+    "Estudiar algo",
+    "Montar un proyecto",
+    "Descansar de verdad"
+   ]
+  },
+  {
+   "id": "sue25",
+   "tipo": "opciones",
+   "categoria": "suenos",
+   "nivel": 2,
+   "texto": "¿Qué sitio del mundo quiere ver {nombre} antes que ningún otro?",
+   "opciones": [
+    "Japón",
+    "La Patagonia",
+    "Las auroras del norte",
+    "Un sitio tranquilo sin turistas"
+   ]
+  },
+  {
+   "id": "sue26",
+   "tipo": "esto_o_aquello",
+   "categoria": "suenos",
+   "nivel": 2,
+   "texto": "{nombre} prefiere soñar con:",
+   "opciones": [
+    "Una vida sencilla",
+    "Una vida con mucho movimiento"
+   ]
+  },
+  {
+   "id": "sue27",
+   "tipo": "opciones",
+   "categoria": "suenos",
+   "nivel": 3,
+   "texto": "¿Qué le haría sentirse en paz a {nombre} al final de un año?",
+   "opciones": [
+    "Haber cuidado a los suyos",
+    "Haber avanzado en lo suyo",
+    "Haber descansado",
+    "Haberse atrevido a algo"
+   ]
+  },
+  {
+   "id": "sue28",
+   "tipo": "opciones",
+   "categoria": "suenos",
+   "nivel": 1,
+   "texto": "Si {nombre} tuviera un negocio propio, ¿de qué sería?",
+   "opciones": [
+    "Un bar o cafetería",
+    "Una tienda de algo que le gusta",
+    "Algo creativo por encargo",
+    "Algo al aire libre"
+   ]
+  },
+  {
+   "id": "sue29",
+   "tipo": "escala",
+   "categoria": "suenos",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cuánto riesgo estaría dispuesto a asumir {nombre} por un sueño?",
+   "min_etiqueta": "Ninguno",
+   "max_etiqueta": "Todo"
+  },
+  {
+   "id": "sue30",
+   "tipo": "opciones",
+   "categoria": "suenos",
+   "nivel": 2,
+   "texto": "¿Qué le pediría {nombre} a los próximos cinco años?",
+   "opciones": [
+    "Más calma",
+    "Más aventuras",
+    "Más tiempo con los suyos",
+    "Más libertad"
+   ]
+  },
+  {
+   "id": "sue31",
+   "tipo": "opciones",
+   "categoria": "suenos",
+   "nivel": 3,
+   "texto": "¿Qué conversación pendiente le gustaría tener a {nombre}?",
+   "opciones": [
+    "Con alguien de su familia",
+    "Con una amistad que se enfrió",
+    "Consigo mismo",
+    "Con alguien a quien admira"
+   ]
+  },
+  {
+   "id": "sue32",
+   "tipo": "opciones",
+   "categoria": "suenos",
+   "nivel": 1,
+   "texto": "Si {nombre} pudiera vivir un día en otra época, ¿cuál elegiría?",
+   "opciones": [
+    "Los años 20",
+    "Los 70",
+    "La Edad Media",
+    "El futuro lejano"
+   ]
+  },
+  {
+   "id": "sue33",
+   "tipo": "opciones",
+   "categoria": "suenos",
+   "nivel": 2,
+   "texto": "¿Qué costumbre nueva le gustaría coger a {nombre}?",
+   "opciones": [
+    "Hacer deporte a diario",
+    "Leer más",
+    "Dormir mejor",
+    "Desconectar del móvil"
+   ]
+  },
+  {
+   "id": "par01",
+   "tipo": "opciones",
+   "categoria": "pareja",
+   "nivel": 2,
+   "texto": "¿Qué plan en pareja le apetece más a {nombre} un viernes?",
+   "opciones": [
+    "Cena fuera",
+    "Sofá y peli",
+    "Salir con más gente",
+    "Una escapada improvisada"
+   ]
+  },
+  {
+   "id": "par02",
+   "tipo": "opciones",
+   "categoria": "pareja",
+   "nivel": 2,
+   "texto": "¿Cómo demuestra {nombre} que le importa alguien?",
+   "opciones": [
+    "Con detalles pequeños",
+    "Diciéndolo claramente",
+    "Estando ahí sin falta",
+    "Haciendo cosas por esa persona"
+   ]
+  },
+  {
+   "id": "par03",
+   "tipo": "esto_o_aquello",
+   "categoria": "pareja",
+   "nivel": 1,
+   "texto": "Con los planes en pareja, ¿qué prefiere {nombre}?",
+   "opciones": [
+    "Que le hagan un plan sorpresa",
+    "Decidir el plan entre los dos"
+   ]
+  },
+  {
+   "id": "par04",
+   "tipo": "escala",
+   "categoria": "pareja",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cuánto le gustan a {nombre} las muestras de cariño en público?",
+   "min_etiqueta": "Le da corte",
+   "max_etiqueta": "Le encantan"
+  },
+  {
+   "id": "par05",
+   "tipo": "opciones",
+   "categoria": "pareja",
+   "nivel": 2,
+   "texto": "¿Qué le hace sentirse querido a {nombre}?",
+   "opciones": [
+    "Que le escuchen de verdad",
+    "Que le hagan reír",
+    "Que le cuiden cuando está bajo",
+    "Que cuenten con él para todo"
+   ]
+  },
+  {
+   "id": "par06",
+   "tipo": "opciones",
+   "categoria": "pareja",
+   "nivel": 1,
+   "texto": "¿Cómo es {nombre} eligiendo película en pareja?",
+   "opciones": [
+    "Propone siempre",
+    "Dice que le da igual y luego opina",
+    "Cede sin problema",
+    "Tardan una hora en decidir"
+   ]
+  },
+  {
+   "id": "par07",
+   "tipo": "opciones",
+   "categoria": "pareja",
+   "nivel": 2,
+   "texto": "¿Qué costumbre de pareja le gusta más a {nombre}?",
+   "opciones": [
+    "Desayunar juntos",
+    "Pasear por la noche",
+    "Ver una serie a medias",
+    "Cocinar juntos"
+   ]
+  },
+  {
+   "id": "par08",
+   "tipo": "esto_o_aquello",
+   "categoria": "pareja",
+   "nivel": 2,
+   "texto": "Cuando algo le molesta, {nombre}:",
+   "opciones": [
+    "Lo dice en el momento",
+    "Necesita pensarlo antes"
+   ]
+  },
+  {
+   "id": "par09",
+   "tipo": "opciones",
+   "categoria": "pareja",
+   "nivel": 2,
+   "texto": "¿Qué detalle inesperado le haría más ilusión a {nombre}?",
+   "opciones": [
+    "Una nota escrita a mano",
+    "Una canción dedicada",
+    "Que le traigan su plato favorito",
+    "Una tarde planeada entera"
+   ]
+  },
+  {
+   "id": "par10",
+   "tipo": "escala",
+   "categoria": "pareja",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cuánto necesita {nombre} su espacio dentro de una relación?",
+   "min_etiqueta": "Poco",
+   "max_etiqueta": "Mucho"
+  },
+  {
+   "id": "par11",
+   "tipo": "opciones",
+   "categoria": "pareja",
+   "nivel": 3,
+   "texto": "¿Qué valora más {nombre} en una relación a largo plazo?",
+   "opciones": [
+    "La confianza",
+    "Las risas",
+    "La complicidad en lo cotidiano",
+    "Que le empujen a mejorar"
+   ]
+  },
+  {
+   "id": "par12",
+   "tipo": "opciones",
+   "categoria": "pareja",
+   "nivel": 1,
+   "texto": "¿Cómo es {nombre} en el reparto de tareas en casa?",
+   "opciones": [
+    "Tiene sus tareas fijas",
+    "Hace lo que vea pendiente",
+    "Hay que recordárselo",
+    "Lo organiza todo"
+   ]
+  },
+  {
+   "id": "par13",
+   "tipo": "esto_o_aquello",
+   "categoria": "pareja",
+   "nivel": 1,
+   "texto": "Un fin de semana en pareja, {nombre} prefiere:",
+   "opciones": [
+    "Estar los dos solos",
+    "Quedar con más gente"
+   ]
+  },
+  {
+   "id": "par14",
+   "tipo": "opciones",
+   "categoria": "pareja",
+   "nivel": 2,
+   "texto": "¿Qué hace {nombre} después de una discusión?",
+   "opciones": [
+    "Busca hablar enseguida",
+    "Necesita un rato",
+    "Hace algo bonito sin decir nada",
+    "Espera a que pase solo"
+   ]
+  },
+  {
+   "id": "par15",
+   "tipo": "opciones",
+   "categoria": "pareja",
+   "nivel": 2,
+   "texto": "¿Qué le parece a {nombre} celebrar aniversarios?",
+   "opciones": [
+    "Imprescindible",
+    "Está bien pero sin montajes",
+    "Se le olvidan",
+    "Prefiere celebrar días normales"
+   ]
+  },
+  {
+   "id": "par16",
+   "tipo": "escala",
+   "categoria": "pareja",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cómo de romántico se considera {nombre}?",
+   "min_etiqueta": "Nada",
+   "max_etiqueta": "Muchísimo"
+  },
+  {
+   "id": "par17",
+   "tipo": "opciones",
+   "categoria": "pareja",
+   "nivel": 2,
+   "texto": "¿Qué viaje en pareja elegiría {nombre}?",
+   "opciones": [
+    "Una escapada de fin de semana",
+    "Dos semanas lejos",
+    "Una ruta en coche",
+    "Un sitio tranquilo sin plan"
+   ]
+  },
+  {
+   "id": "par18",
+   "tipo": "opciones",
+   "categoria": "pareja",
+   "nivel": 3,
+   "texto": "¿Qué le cuesta más decir a {nombre}?",
+   "opciones": [
+    "Que necesita ayuda",
+    "Que algo le ha dolido",
+    "Que se ha equivocado",
+    "Lo que siente"
+   ]
+  },
+  {
+   "id": "par19",
+   "tipo": "opciones",
+   "categoria": "pareja",
+   "nivel": 1,
+   "texto": "¿Cómo duerme {nombre} acompañado?",
+   "opciones": [
+    "Pegado",
+    "Cada uno en su lado",
+    "Robando la manta",
+    "Necesita su sitio exacto"
+   ]
+  },
+  {
+   "id": "par20",
+   "tipo": "esto_o_aquello",
+   "categoria": "pareja",
+   "nivel": 2,
+   "texto": "{nombre} prefiere que le digan:",
+   "opciones": [
+    "Lo que ha hecho bien",
+    "Lo que puede mejorar"
+   ]
+  },
+  {
+   "id": "par21",
+   "tipo": "opciones",
+   "categoria": "pareja",
+   "nivel": 2,
+   "texto": "¿Qué hace {nombre} cuando la otra persona está de bajón?",
+   "opciones": [
+    "Escuchar sin más",
+    "Buscar soluciones",
+    "Sacarle a hacer algo",
+    "Darle espacio"
+   ]
+  },
+  {
+   "id": "par22",
+   "tipo": "opciones",
+   "categoria": "pareja",
+   "nivel": 1,
+   "texto": "¿Cómo se despide {nombre} por las mañanas?",
+   "opciones": [
+    "Con un beso siempre",
+    "Con un mensaje luego",
+    "Sin ceremonias",
+    "Depende de la prisa"
+   ]
+  },
+  {
+   "id": "par23",
+   "tipo": "escala",
+   "categoria": "pareja",
+   "nivel": 3,
+   "texto": "Del 1 al 10, ¿cuánto le cuesta a {nombre} pedir perdón?",
+   "min_etiqueta": "Nada",
+   "max_etiqueta": "Muchísimo"
+  },
+  {
+   "id": "par24",
+   "tipo": "opciones",
+   "categoria": "pareja",
+   "nivel": 2,
+   "texto": "¿Qué tradición le gustaría empezar a {nombre} en pareja?",
+   "opciones": [
+    "Un viaje al año al mismo sitio",
+    "Una cena especial cada mes",
+    "Una foto cada aniversario",
+    "Un día sin móviles a la semana"
+   ]
+  },
+  {
+   "id": "par25",
+   "tipo": "opciones",
+   "categoria": "pareja",
+   "nivel": 2,
+   "texto": "¿Qué le hace más gracia a {nombre} de convivir con alguien?",
+   "opciones": [
+    "Las conversaciones absurdas",
+    "Las manías del otro",
+    "Los planes improvisados en casa",
+    "Los silencios cómodos"
+   ]
+  },
+  {
+   "id": "par26",
+   "tipo": "esto_o_aquello",
+   "categoria": "pareja",
+   "nivel": 2,
+   "texto": "Para {nombre}, es mejor:",
+   "opciones": [
+    "Hablarlo todo",
+    "Dejar pasar lo pequeño"
+   ]
+  },
+  {
+   "id": "par27",
+   "tipo": "opciones",
+   "categoria": "pareja",
+   "nivel": 3,
+   "texto": "¿Qué le daría más seguridad a {nombre} en una relación?",
+   "opciones": [
+    "Que se lo digan a menudo",
+    "Los planes de futuro juntos",
+    "La rutina compartida",
+    "Sentirse aceptado tal cual es"
+   ]
+  },
+  {
+   "id": "par28",
+   "tipo": "opciones",
+   "categoria": "pareja",
+   "nivel": 1,
+   "texto": "¿Cómo elige {nombre} un regalo para su pareja?",
+   "opciones": [
+    "Apunta ideas durante meses",
+    "Lo compra el día antes",
+    "Pregunta directamente",
+    "Regala experiencias"
+   ]
+  },
+  {
+   "id": "par29",
+   "tipo": "opciones",
+   "categoria": "pareja",
+   "nivel": 2,
+   "texto": "¿Qué tipo de plan juntos recuerda mejor {nombre}?",
+   "opciones": [
+    "Los que salieron mal y dieron risa",
+    "Los muy preparados",
+    "Los improvisados",
+    "Los tranquilos en casa"
+   ]
+  },
+  {
+   "id": "par30",
+   "tipo": "escala",
+   "categoria": "pareja",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cuánto le gusta a {nombre} hacer planes a largo plazo en pareja?",
+   "min_etiqueta": "Prefiere el presente",
+   "max_etiqueta": "Le encanta"
+  },
+  {
+   "id": "par31",
+   "tipo": "opciones",
+   "categoria": "pareja",
+   "nivel": 2,
+   "texto": "¿Qué cosa pequeña del otro le alegra el día a {nombre}?",
+   "opciones": [
+    "Un mensaje a media mañana",
+    "Que le preparen algo",
+    "Un abrazo sin motivo",
+    "Que le cuenten una tontería"
+   ]
+  },
+  {
+   "id": "par32",
+   "tipo": "opciones",
+   "categoria": "pareja",
+   "nivel": 3,
+   "texto": "¿Qué ha aprendido {nombre} estando en pareja?",
+   "opciones": [
+    "A escuchar mejor",
+    "A ceder sin enfadarse",
+    "A decir lo que siente",
+    "A disfrutar de lo sencillo"
+   ]
+  },
+  {
+   "id": "par33",
+   "tipo": "opciones",
+   "categoria": "pareja",
+   "nivel": 1,
+   "texto": "¿Quién propone más planes de los dos, según {nombre}?",
+   "opciones": [
+    "Él o ella",
+    "La otra persona",
+    "Los dos por igual",
+    "Ninguno, surgen solos"
+   ]
+  },
+  {
+   "id": "pic01",
+   "tipo": "opciones",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "¿Qué es lo primero en lo que se fija {nombre} cuando alguien le atrae?",
+   "opciones": [
+    "La mirada",
+    "La sonrisa",
+    "La voz",
+    "Cómo se mueve"
+   ]
+  },
+  {
+   "id": "pic02",
+   "tipo": "opciones",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "¿Cómo liga {nombre} cuando se lo propone?",
+   "opciones": [
+    "Con conversación y humor",
+    "Con miradas y poco más",
+    "Yendo directo",
+    "Se bloquea y no liga nada"
+   ]
+  },
+  {
+   "id": "pic03",
+   "tipo": "esto_o_aquello",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "¿Qué le pone más a {nombre}?",
+   "opciones": [
+    "Que le susurren al oído",
+    "Que le besen el cuello"
+   ]
+  },
+  {
+   "id": "pic04",
+   "tipo": "escala",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cómo de lanzado es {nombre} para dar el primer paso?",
+   "min_etiqueta": "Espera siempre",
+   "max_etiqueta": "Va sin dudarlo"
+  },
+  {
+   "id": "pic05",
+   "tipo": "opciones",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "¿Dónde le gusta más a {nombre} que le acaricien?",
+   "opciones": [
+    "El pelo",
+    "La espalda",
+    "El cuello",
+    "Las manos"
+   ]
+  },
+  {
+   "id": "pic06",
+   "tipo": "opciones",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "¿Qué tipo de beso prefiere {nombre}?",
+   "opciones": [
+    "Uno corto por sorpresa",
+    "Uno largo y lento",
+    "Uno con prisa y ganas",
+    "Uno en mitad de la risa"
+   ]
+  },
+  {
+   "id": "pic07",
+   "tipo": "esto_o_aquello",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "Dando el primer paso, a {nombre} le gusta más:",
+   "opciones": [
+    "Tomar la iniciativa",
+    "Que la tomen por él"
+   ]
+  },
+  {
+   "id": "pic08",
+   "tipo": "opciones",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "¿Qué le parece a {nombre} un mensaje subido de tono a media tarde?",
+   "opciones": [
+    "Le alegra el día",
+    "Le da vergüenza",
+    "Responde con otro peor",
+    "Se lo guarda para luego"
+   ]
+  },
+  {
+   "id": "pic09",
+   "tipo": "escala",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cuánto le gusta a {nombre} bailar muy pegado?",
+   "min_etiqueta": "Nada",
+   "max_etiqueta": "Muchísimo"
+  },
+  {
+   "id": "pic10",
+   "tipo": "opciones",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "¿Qué gesto le desarma a {nombre}?",
+   "opciones": [
+    "Una mano en la nuca",
+    "Que le miren fijamente y callen",
+    "Un abrazo por detrás",
+    "Una sonrisa de medio lado"
+   ]
+  },
+  {
+   "id": "pic11",
+   "tipo": "opciones",
+   "categoria": "picante",
+   "nivel": 3,
+   "texto": "¿Qué le resulta más atractivo a {nombre} en alguien?",
+   "opciones": [
+    "La seguridad",
+    "El sentido del humor",
+    "El misterio",
+    "La ternura"
+   ]
+  },
+  {
+   "id": "pic12",
+   "tipo": "esto_o_aquello",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "Para {nombre}, mejor:",
+   "opciones": [
+    "Luz encendida",
+    "A oscuras"
+   ]
+  },
+  {
+   "id": "pic13",
+   "tipo": "opciones",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "¿Qué haría {nombre} si se quedara a solas con quien le gusta y hubiera tensión?",
+   "opciones": [
+    "Romper el hielo con una broma",
+    "Aguantar la mirada",
+    "Acercarse sin decir nada",
+    "Buscar una excusa para irse"
+   ]
+  },
+  {
+   "id": "pic14",
+   "tipo": "escala",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cómo de atrevido es {nombre} cuando nadie les ve?",
+   "min_etiqueta": "Igual que siempre",
+   "max_etiqueta": "Otra persona"
+  },
+  {
+   "id": "pic15",
+   "tipo": "opciones",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "¿Qué prenda del otro le gusta más a {nombre}?",
+   "opciones": [
+    "Una camisa blanca",
+    "Algo de cuero",
+    "Ropa cómoda de estar por casa",
+    "Su propia ropa puesta en el otro"
+   ]
+  },
+  {
+   "id": "pic16",
+   "tipo": "opciones",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "¿Cuál sería el escenario favorito de {nombre} para una noche especial?",
+   "opciones": [
+    "Un hotel bonito",
+    "Su propia casa",
+    "Una casa en medio del campo",
+    "Un sitio improvisado"
+   ]
+  },
+  {
+   "id": "pic17",
+   "tipo": "esto_o_aquello",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "En la intimidad, {nombre} prefiere:",
+   "opciones": [
+    "Que le digan cosas al oído",
+    "Que no digan nada"
+   ]
+  },
+  {
+   "id": "pic18",
+   "tipo": "opciones",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "¿Qué le parece a {nombre} que le hagan esperar a propósito?",
+   "opciones": [
+    "Le encanta",
+    "Le pone nervioso",
+    "Pierde el interés",
+    "Se lo devuelve el doble"
+   ]
+  },
+  {
+   "id": "pic19",
+   "tipo": "escala",
+   "categoria": "picante",
+   "nivel": 3,
+   "texto": "Del 1 al 10, ¿cuánto le cuesta a {nombre} decir lo que le apetece?",
+   "min_etiqueta": "Nada, lo dice",
+   "max_etiqueta": "Muchísimo"
+  },
+  {
+   "id": "pic20",
+   "tipo": "opciones",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "¿Qué momento del día le apetece más a {nombre}?",
+   "opciones": [
+    "Por la mañana",
+    "Después de comer",
+    "Antes de dormir",
+    "A media madrugada"
+   ]
+  },
+  {
+   "id": "pic21",
+   "tipo": "opciones",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "¿Cómo reacciona {nombre} si le hacen un piropo directo en la calle de su pareja?",
+   "opciones": [
+    "Se pone colorado",
+    "Le sigue el juego",
+    "Se ríe y lo disimula",
+    "Le encanta y se nota"
+   ]
+  },
+  {
+   "id": "pic22",
+   "tipo": "esto_o_aquello",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "En una noche con ganas, a {nombre} le gusta más:",
+   "opciones": [
+    "La prisa",
+    "La calma"
+   ]
+  },
+  {
+   "id": "pic23",
+   "tipo": "opciones",
+   "categoria": "picante",
+   "nivel": 3,
+   "texto": "¿Qué fantasía reconocería {nombre} sin mucho problema?",
+   "opciones": [
+    "Una escapada de fin de semana sin avisar a nadie",
+    "Una cita a ciegas con su propia pareja",
+    "Un reencuentro después de días sin verse",
+    "Una noche sin móviles ni reloj"
+   ]
+  },
+  {
+   "id": "pic24",
+   "tipo": "opciones",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "¿Qué haría más efecto en {nombre}?",
+   "opciones": [
+    "Una mirada desde el otro lado de la sala",
+    "Una mano en la cintura al pasar",
+    "Un mensaje con una sola palabra",
+    "Que le aparten el pelo de la cara"
+   ]
+  },
+  {
+   "id": "pic25",
+   "tipo": "escala",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "Del 1 al 10, ¿cuánto disfruta {nombre} del juego previo de todo un día de indirectas?",
+   "min_etiqueta": "Prefiere ir al grano",
+   "max_etiqueta": "Es lo mejor"
+  },
+  {
+   "id": "pic26",
+   "tipo": "opciones",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "¿Qué cumplido le gusta más a {nombre}?",
+   "opciones": [
+    "Que le digan que está guapo",
+    "Que le digan que es listo",
+    "Que le digan que es divertido",
+    "Que le digan que le echan de menos"
+   ]
+  },
+  {
+   "id": "pic27",
+   "tipo": "opciones",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "¿Qué haría {nombre} con una noche a solas en un hotel sin planes?",
+   "opciones": [
+    "Pedir cena a la habitación",
+    "Bajar al bar a tomar algo",
+    "Bañera y música",
+    "Dormir doce horas"
+   ]
+  },
+  {
+   "id": "pic28",
+   "tipo": "esto_o_aquello",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "{nombre} prefiere una noche:",
+   "opciones": [
+    "Planeada al detalle",
+    "Totalmente improvisada"
+   ]
+  },
+  {
+   "id": "pic29",
+   "tipo": "opciones",
+   "categoria": "picante",
+   "nivel": 3,
+   "texto": "¿Qué le gustaría a {nombre} que le pidieran más a menudo?",
+   "opciones": [
+    "Que le abracen más",
+    "Que le besen al llegar",
+    "Que le digan lo que piensan de él",
+    "Que le sorprendan"
+   ]
+  },
+  {
+   "id": "pic30",
+   "tipo": "opciones",
+   "categoria": "picante",
+   "nivel": 2,
+   "texto": "¿Cómo se comporta {nombre} cuando alguien le gusta mucho?",
+   "opciones": [
+    "Se vuelve muy hablador",
+    "Se queda callado",
+    "Hace más bromas de lo normal",
+    "Se pone intenso del todo"
+   ]
+  }
+ ]
+}
