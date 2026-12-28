@@ -73,6 +73,11 @@ export function pintarPieJugar(texto) {
   $('pie-jugar').textContent = texto;
 }
 
+/** Línea discreta con la versión, para saber qué tiene cargado el móvil. */
+export function pintarVersion(texto) {
+  $('version').textContent = texto;
+}
+
 /* ───────── Pase del móvil ───────── */
 
 export function pintarPase({ motivo, nombre, jugador, progreso }) {

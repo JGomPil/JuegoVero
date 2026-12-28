@@ -16,6 +16,10 @@ import * as juego from './juego.js';
 import * as nunca from './nunca.js';
 import * as ui from './ui.js';
 
+/** Se enseña en la pantalla de inicio: así se sabe de un vistazo qué versión
+ *  tiene cargada un móvil. Súbela al cambiar algo que se note. */
+const VERSION_JUEGO = '3 · dos juegos';
+
 let banco = null;        // preguntas de «¿Cuánto me conoces?»
 let bancoNunca = null;   // frases de «Yo nunca he…»
 let ajustes = almacen.AJUSTES_POR_DEFECTO;
@@ -42,6 +46,7 @@ async function arrancar() {
   ajustes = almacen.leerAjustes();
   modo = ajustes.juego;
   ui.pintarAjustes(ajustes);
+  ui.pintarVersion(`Versión ${VERSION_JUEGO}`);
   refrescarInicio();
   conectarTodo();
 
@@ -58,7 +63,20 @@ async function arrancar() {
 function registrarServicio() {
   if (!('serviceWorker' in navigator)) return;
   if (location.protocol !== 'https:' && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') return;
-  navigator.serviceWorker.register('sw.js').catch(() => { /* sin conexión offline, el juego sigue */ });
+
+  // Si ya había una versión instalada y entra una nueva, se recarga sola. Sin
+  // esto el móvil podía quedarse con media versión vieja y botones muertos.
+  const habiaVersion = !!navigator.serviceWorker.controller;
+  let recargando = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (!habiaVersion || recargando || partida) return;   // nunca en mitad de una partida
+    recargando = true;
+    location.reload();
+  });
+
+  navigator.serviceWorker.register('sw.js')
+    .then((registro) => registro.update().catch(() => {}))
+    .catch(() => { /* sin conexión offline, el juego sigue */ });
 }
 
 /* ───────── Pantalla de inicio ───────── */

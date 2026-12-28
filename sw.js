@@ -9,11 +9,12 @@
  * funcionando igual.
  */
 
-const VERSION = 'cmc-v3';
+const VERSION = 'cmc-v4';
 const ESPERA_MAXIMA = 2500;
 const ARCHIVOS = [
   './',
   'index.html',
+  'reparar.html',
   'css/estilos.css',
   'js/app.js',
   'js/ui.js',
@@ -21,6 +22,7 @@ const ARCHIVOS = [
   'js/nunca.js',
   'js/datos.js',
   'js/almacen.js',
+  'js/reparar.js',
   'datos/preguntas.json',
   'datos/nunca.json',
   'manifest.webmanifest',

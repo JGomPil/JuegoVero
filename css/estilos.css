@@ -283,6 +283,8 @@ body {
 .aviso { font-size: .82rem; color: var(--bien); min-height: 1em; }
 
 .record { text-align: center; color: var(--texto-tenue); font-size: .85rem; margin: 14px 0 0; }
+.version { text-align: center; color: var(--texto-tenue); font-size: .72rem; opacity: .55; margin: 8px 0 0; }
+.texto-largo a { color: var(--acento); }
 
 /* ───────── Pase del móvil ───────── */
 

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#161022">
+<meta name="color-scheme" content="dark">
+<title>Reparar la instalación</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<main id="principal">
+  <section class="pantalla activa" aria-label="Reparar la instalación">
+    <div class="bloque centrado">
+      <p class="sobretitulo">¿Cuánto me conoces?</p>
+      <h1 class="titulo-pausa">Reparar la instalación</h1>
+      <p class="instruccion">
+        Si el móvil se ha quedado con una versión vieja del juego, esto borra la
+        copia guardada y vuelve a bajarla. No toca tus ajustes ni el récord.
+      </p>
+      <button class="btn btn-primario" id="btn-reparar">Reparar y abrir el juego</button>
+      <p class="aviso" id="estado" role="status" aria-live="polite"></p>
+      <p class="nota-privacidad">
+        Sigue sin haber servidor ni cuentas: esto solo limpia lo que el propio
+        navegador había guardado de esta página.
+      </p>
+    </div>
+  </section>
+</main>
+
+<script type="module" src="js/reparar.js"></script>
+</body>
+</html>
