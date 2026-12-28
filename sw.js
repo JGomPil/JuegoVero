@@ -4,7 +4,7 @@
  * No envía nada a ningún sitio: no hay red que valga más allá de este sitio.
  */
 
-const VERSION = 'cmc-v1';
+const VERSION = 'cmc-v2';
 const ARCHIVOS = [
   './',
   'index.html',
@@ -12,9 +12,11 @@ const ARCHIVOS = [
   'js/app.js',
   'js/ui.js',
   'js/juego.js',
+  'js/nunca.js',
   'js/datos.js',
   'js/almacen.js',
   'datos/preguntas.json',
+  'datos/nunca.json',
   'manifest.webmanifest',
   'iconos/icono-192.png',
   'iconos/icono-512.png',

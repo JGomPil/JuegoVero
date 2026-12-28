@@ -1,7 +1,7 @@
 {
   "name": "¿Cuánto me conoces?",
   "short_name": "Me conoces",
-  "description": "Juego para dos personas con un solo móvil: uno responde en secreto y el otro adivina. Sin cuentas, sin servidor y sin guardar respuestas.",
+  "description": "Dos juegos para dos personas con un solo móvil: adivinar qué ha contestado la otra persona y «Yo nunca he…». Sin cuentas, sin servidor y sin guardar respuestas.",
   "lang": "es-ES",
   "dir": "ltr",
   "start_url": ".",

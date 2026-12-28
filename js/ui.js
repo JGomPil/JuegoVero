@@ -35,7 +35,8 @@ export function vibrar(patron) {
 
 /* ───────── Pantalla de inicio ───────── */
 
-export function pintarAjustes({ duracion, ambiente, picante }) {
+export function pintarAjustes({ juego, duracion, ambiente, picante }) {
+  marcarFichas('grp-juego', juego);
   marcarFichas('grp-duracion', duracion);
   marcarFichas('grp-ambiente', ambiente);
   $('chk-picante').checked = picante === true;
@@ -60,11 +61,16 @@ export function leerNombres() {
   return [$('nombre1').value, $('nombre2').value];
 }
 
-export function pintarRecord(record) {
+export function pintarRecord(record, etiqueta = 'aciertos') {
   const el = $('record');
-  if (!record) { el.hidden = true; return; }
-  el.textContent = `Récord de la pareja: ${record.porcentaje}% de aciertos`;
+  if (!record) { el.hidden = true; el.textContent = ''; return; }
+  el.textContent = `Récord de la pareja: ${record.porcentaje}% de ${etiqueta}`;
   el.hidden = false;
+}
+
+/** Línea pequeña bajo el botón «Jugar ya», con lo que se va a jugar. */
+export function pintarPieJugar(texto) {
+  $('pie-jugar').textContent = texto;
 }
 
 /* ───────── Pase del móvil ───────── */
@@ -144,7 +150,7 @@ function reiniciarMantener() {
  * Pinta la pregunta. alSeleccionar recibe el valor elegido (índice u 1-10).
  * No deja rastro de la selección anterior.
  */
-export function pintarPregunta({ pregunta, texto, modo, etiquetaModo, nota, contador, marcador }, alSeleccionar) {
+export function pintarPregunta({ pregunta, texto, modo, etiquetaModo, nota, contador, marcador, variante }, alSeleccionar) {
   $('preg-contador').textContent = contador;
   pintarMarcador('preg-marcador', marcador);
   const elModo = $('preg-modo');
@@ -156,6 +162,7 @@ export function pintarPregunta({ pregunta, texto, modo, etiquetaModo, nota, cont
 
   const contOpciones = $('preg-opciones');
   const contEscala = $('preg-escala');
+  contOpciones.className = variante === 'nunca' ? 'opciones opciones-nunca' : 'opciones';
   contOpciones.replaceChildren();
   $('escala-botones').replaceChildren();
   $('btn-confirmar').disabled = true;
@@ -212,7 +219,7 @@ export function limpiarPregunta() {
 
 /* ───────── Revelación ───────── */
 
-export function pintarRevelacion({ pregunta, nombreReal, nombreAdivina, jugadorReal, valorReal, valorAdivina, veredicto, detalle, contador, marcador }) {
+export function pintarRevelacion({ pregunta, quienReal, quienAdivina, jugadorReal, valorReal, valorAdivina, veredicto, detalle, contador, marcador }) {
   $('rev-contador').textContent = contador;
   pintarMarcador('rev-marcador', marcador);
   $('rev-pregunta').textContent = pregunta;
@@ -222,9 +229,9 @@ export function pintarRevelacion({ pregunta, nombreReal, nombreAdivina, jugadorR
   real.className = `tarjeta ${jugadorReal === 0 ? 'tarjeta-j1' : 'tarjeta-j2'}`;
   adiv.className = `tarjeta ${jugadorReal === 0 ? 'tarjeta-j2' : 'tarjeta-j1'}`;
 
-  $('rev-quien-real').textContent = `${nombreReal} contestó`;
+  $('rev-quien-real').textContent = quienReal;
   $('rev-valor-real').textContent = valorReal;
-  $('rev-quien-adivina').textContent = `${nombreAdivina} dijo`;
+  $('rev-quien-adivina').textContent = quienAdivina;
   $('rev-valor-adivina').textContent = valorAdivina;
 
   const el = $('rev-veredicto');
@@ -262,12 +269,15 @@ function pintarMarcador(id, { nombres, puntos }) {
   el.append(uno, sep, dos);
 }
 
-export function pintarResumen({ titular, nombres, puntos, detalle, record }) {
+export function pintarResumen({ titular, nombres, puntos, leyenda, detalle, record }) {
   $('res-titular').textContent = titular;
   $('res-nombre1').textContent = nombres[0];
   $('res-nombre2').textContent = nombres[1];
   $('res-puntos1').textContent = String(puntos[0]);
   $('res-puntos2').textContent = String(puntos[1]);
+  const elLeyenda = $('res-leyenda');
+  if (leyenda) { elLeyenda.textContent = leyenda; elLeyenda.hidden = false; }
+  else { elLeyenda.hidden = true; elLeyenda.textContent = ''; }
   $('res-detalle').textContent = detalle;
   const elRecord = $('res-record');
   if (record) { elRecord.textContent = record; elRecord.hidden = false; }

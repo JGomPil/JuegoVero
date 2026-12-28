@@ -10,7 +10,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="index, follow">
-<meta name="description" content="Juego para dos personas con un solo móvil: uno responde en secreto y el otro adivina. Sin cuentas, sin servidor y sin guardar respuestas.">
+<meta name="description" content="Dos juegos para dos personas con un solo móvil: adivinar qué ha contestado la otra persona y «Yo nunca he…». Sin cuentas, sin servidor y sin guardar respuestas.">
 <meta name="theme-color" content="#161022">
 <meta name="color-scheme" content="dark">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -32,9 +32,21 @@
   <section class="pantalla activa" id="p-inicio" aria-label="Inicio">
     <div class="bloque centrado">
       <h1 class="titulo">¿Cuánto<br><em>me conoces</em>?</h1>
-      <p class="lema">Un móvil, dos personas, por turnos.<br>Uno responde en secreto y el otro adivina.</p>
+      <p class="lema">Un móvil, dos personas, por turnos.<br>Dos juegos para elegir.</p>
+
+      <div class="fichas fichas-juego" role="radiogroup" aria-label="A qué jugamos" id="grp-juego">
+        <button type="button" class="ficha ficha-juego" role="radio" data-valor="conoces" aria-checked="true">
+          ¿Cuánto me conoces?
+          <small>Uno responde en secreto sobre sí mismo y el otro adivina</small>
+        </button>
+        <button type="button" class="ficha ficha-juego" role="radio" data-valor="nunca" aria-checked="false">
+          Yo nunca he…
+          <small>Los dos confesáis en secreto y se revela a la vez</small>
+        </button>
+      </div>
+
       <button class="btn btn-grande btn-primario" id="btn-jugar-ya">Jugar ya</button>
-      <p class="pie-boton">Partida normal · 10 preguntas · ambiente mezcla</p>
+      <p class="pie-boton" id="pie-jugar">Partida normal · 10 preguntas · ambiente mezcla</p>
     </div>
 
     <details class="plegable" id="det-ajustes">
@@ -44,9 +56,9 @@
         <fieldset class="grupo">
           <legend>Duración</legend>
           <div class="fichas" role="radiogroup" aria-label="Duración" id="grp-duracion">
-            <button type="button" class="ficha" role="radio" data-valor="rapida" aria-checked="false">Rápida<small>6 preguntas</small></button>
-            <button type="button" class="ficha" role="radio" data-valor="normal" aria-checked="true">Normal<small>10 preguntas</small></button>
-            <button type="button" class="ficha" role="radio" data-valor="larga" aria-checked="false">Larga<small>20 preguntas</small></button>
+            <button type="button" class="ficha" role="radio" data-valor="rapida" aria-checked="false">Rápida<small>6 rondas</small></button>
+            <button type="button" class="ficha" role="radio" data-valor="normal" aria-checked="true">Normal<small>10 rondas</small></button>
+            <button type="button" class="ficha" role="radio" data-valor="larga" aria-checked="false">Larga<small>20 rondas</small></button>
           </div>
         </fieldset>
 
@@ -64,8 +76,8 @@
             <input type="checkbox" id="chk-picante">
             <span class="palanca" aria-hidden="true"></span>
             <span class="interruptor-texto">
-              Preguntas picantes
-              <small>Tono pícaro y sugerente. Desactivado por defecto.</small>
+              Modo picante
+              <small>Preguntas y frases de tono pícaro. Desactivado por defecto.</small>
             </span>
           </label>
         </div>
@@ -98,7 +110,7 @@
           <li>Las respuestas viven solo en la memoria de la página y se borran al pasar a la siguiente pregunta.</li>
           <li>Del resumen final solo se conservan los puntos, nunca lo que se contestó.</li>
           <li>Los nombres son opcionales y no se guardan en ningún sitio.</li>
-          <li>En el móvil solo quedan los ajustes, los números de las preguntas ya vistas y el récord.</li>
+          <li>En el móvil solo quedan los ajustes, los números de las preguntas y frases ya vistas, y el récord de cada juego.</li>
           <li>Si recargas o cierras la página, la partida se pierde. Es a propósito.</li>
         </ul>
         <button class="btn btn-peligro" id="btn-borrar">Borrar todo lo guardado</button>
@@ -183,13 +195,14 @@
           <span class="marcador-puntos" id="res-puntos2">0</span>
         </div>
       </div>
+      <p class="res-leyenda" id="res-leyenda" hidden></p>
       <p class="res-detalle" id="res-detalle"></p>
       <p class="res-record" id="res-record" hidden></p>
       <div class="acciones">
         <button class="btn btn-primario" id="btn-otra">Jugar otra vez</button>
         <button class="btn btn-fantasma" id="btn-inicio">Volver al inicio</button>
       </div>
-      <p class="nota-privacidad">De la partida solo se han guardado los puntos del récord. Las respuestas ya no existen.</p>
+      <p class="nota-privacidad">De la partida solo se ha guardado el récord. Las respuestas ya no existen.</p>
     </div>
   </section>
 

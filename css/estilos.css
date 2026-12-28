@@ -206,6 +206,25 @@ body {
 }
 .ficha[aria-checked="true"] small { color: var(--texto); opacity: .8; }
 
+/* Elección de juego en el inicio: dos fichas grandes, una debajo de otra. */
+.fichas-juego {
+  flex-direction: column;
+  width: 100%;
+  max-width: 420px;
+  margin: 2px 0 2px;
+}
+.ficha-juego {
+  align-items: flex-start;
+  text-align: left;
+  gap: 3px;
+  padding: 14px 16px;
+  border-radius: var(--radio);
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+.ficha-juego small { font-size: .78rem; line-height: 1.3; }
+.ficha-juego[aria-checked="true"] { box-shadow: 0 6px 18px rgba(0, 0, 0, .3); }
+
 .interruptor { display: flex; align-items: flex-start; gap: 12px; cursor: pointer; }
 .interruptor input { position: absolute; opacity: 0; width: 0; height: 0; }
 .palanca {
@@ -361,6 +380,25 @@ body {
   background: linear-gradient(100deg, rgba(255, 207, 92, .18), rgba(255, 135, 176, .14));
 }
 
+/* Modo «Yo nunca he…»: solo dos respuestas, grandes y centradas. */
+.opciones-nunca { gap: 12px; margin-top: 4px; }
+.opciones-nunca .opcion {
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.1rem;
+  padding: 22px 18px;
+}
+.opciones-nunca .opcion:first-child {
+  background: linear-gradient(100deg, rgba(255, 135, 176, .16), rgba(255, 207, 92, .10));
+}
+.opciones-nunca .opcion:last-child {
+  background: linear-gradient(100deg, rgba(84, 214, 192, .14), rgba(255, 255, 255, .04));
+}
+.opciones-nunca .opcion[aria-pressed="true"] {
+  border-color: var(--acento);
+  background: linear-gradient(100deg, rgba(255, 207, 92, .26), rgba(255, 135, 176, .18));
+}
+
 .escala { display: flex; flex-direction: column; gap: 8px; }
 .escala-botones { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
 .escala-boton {
@@ -438,6 +476,7 @@ body {
 .marcador-j1 .marcador-puntos { color: var(--j1); }
 .marcador-j2 .marcador-puntos { color: var(--j2); }
 .marcador-sep { color: var(--texto-tenue); font-size: 1.6rem; }
+.res-leyenda { color: var(--texto-tenue); font-size: .76rem; margin: 0; text-transform: uppercase; letter-spacing: .08em; }
 .res-detalle { color: var(--texto-tenue); margin: 0; max-width: 30ch; }
 .res-record { color: var(--acento); font-weight: 650; margin: 0; }
 

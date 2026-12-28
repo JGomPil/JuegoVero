@@ -1,8 +1,9 @@
-/* datos.js — carga del banco de preguntas y selección de la ronda.
- * El banco es un archivo estático del propio sitio: no se pide nada a nadie más.
+/* datos.js — carga de los bancos y selección de las preguntas de la ronda.
+ * Los bancos son archivos estáticos del propio sitio: no se pide nada a nadie más.
  */
 
-const RUTA_BANCO = 'datos/preguntas.json';
+const RUTA_PREGUNTAS = 'datos/preguntas.json';   // modo «¿Cuánto me conoces?»
+const RUTA_NUNCA = 'datos/nunca.json';           // modo «Yo nunca he…»
 
 /** Niveles que entran según el ambiente elegido. */
 const NIVELES_POR_AMBIENTE = {
@@ -11,15 +12,21 @@ const NIVELES_POR_AMBIENTE = {
   mezcla: [1, 2, 3],
 };
 
-export async function cargarBanco() {
-  const respuesta = await fetch(RUTA_BANCO, { cache: 'no-cache' });
+async function cargar(ruta, campo) {
+  const respuesta = await fetch(ruta, { cache: 'no-cache' });
   if (!respuesta.ok) throw new Error(`No se pudo leer el banco (${respuesta.status})`);
   const datos = await respuesta.json();
-  if (!Array.isArray(datos?.preguntas) || datos.preguntas.length === 0) {
+  if (!Array.isArray(datos?.[campo]) || datos[campo].length === 0) {
     throw new Error('El banco de preguntas está vacío');
   }
-  return datos.preguntas;
+  return datos[campo];
 }
+
+/** Banco de preguntas de «¿Cuánto me conoces?». */
+export const cargarBanco = () => cargar(RUTA_PREGUNTAS, 'preguntas');
+
+/** Banco de frases de «Yo nunca he…». */
+export const cargarBancoNunca = () => cargar(RUTA_NUNCA, 'frases');
 
 /**
  * Deja solo las preguntas que encajan con el ambiente.
