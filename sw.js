@@ -2,9 +2,15 @@
  *
  * Solo guarda los archivos del propio juego y nunca intercepta otra cosa.
  * No envía nada a ningún sitio: no hay red que valga más allá de este sitio.
+ *
+ * Estrategia: red primero con un tiempo máximo corto, y la caché como red de
+ * seguridad. Así nunca se mezcla un index.html nuevo con un JavaScript viejo
+ * (eso dejaba botones que no respondían al actualizar), y sin conexión sigue
+ * funcionando igual.
  */
 
-const VERSION = 'cmc-v2';
+const VERSION = 'cmc-v3';
+const ESPERA_MAXIMA = 2500;
 const ARCHIVOS = [
   './',
   'index.html',
@@ -47,24 +53,36 @@ self.addEventListener('fetch', (evento) => {
   const url = new URL(peticion.url);
   if (url.origin !== self.location.origin) return;   // nada de otros dominios
 
-  evento.respondWith(
-    caches.match(peticion, { ignoreSearch: true }).then((guardado) => {
-      if (guardado) {
-        // Refresca en segundo plano para la próxima visita.
-        fetch(peticion)
-          .then((red) => { if (red.ok) caches.open(VERSION).then((c) => c.put(peticion, red.clone())); })
-          .catch(() => {});
-        return guardado;
-      }
-      return fetch(peticion)
-        .then((red) => {
-          if (red.ok) {
-            const copia = red.clone();
-            caches.open(VERSION).then((c) => c.put(peticion, copia));
-          }
-          return red;
-        })
-        .catch(() => caches.match('index.html'));
-    })
-  );
+  evento.respondWith(responder(peticion));
 });
+
+/** Intenta la red; si tarda demasiado o falla, tira de lo guardado. */
+async function responder(peticion) {
+  const cache = await caches.open(VERSION);
+  try {
+    const red = await conTiempo(fetch(peticion), ESPERA_MAXIMA);
+    if (red.ok) cache.put(peticion, red.clone()).catch(() => {});
+    return red;
+  } catch {
+    const guardado = await cache.match(peticion, { ignoreSearch: true });
+    if (guardado) return guardado;
+    if (peticion.mode === 'navigate') {
+      const portada = await cache.match('index.html');
+      if (portada) return portada;
+    }
+    return new Response('Sin conexión y sin copia guardada.', {
+      status: 503,
+      headers: { 'Content-Type': 'text/plain; charset=utf-8' },
+    });
+  }
+}
+
+function conTiempo(promesa, ms) {
+  return new Promise((resolver, rechazar) => {
+    const reloj = setTimeout(() => rechazar(new Error('la red tarda demasiado')), ms);
+    promesa.then(
+      (valor) => { clearTimeout(reloj); resolver(valor); },
+      (error) => { clearTimeout(reloj); rechazar(error); },
+    );
+  });
+}

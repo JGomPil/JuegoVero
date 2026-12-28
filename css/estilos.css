@@ -72,6 +72,8 @@ body {
   flex-direction: column;
   padding: calc(18px + var(--alto-seguro-sup)) 20px calc(18px + var(--alto-seguro-inf));
   animation: entrar .28s ease both;
+  overflow-y: auto;            /* en pantallas bajas se puede desplazar */
+  -webkit-overflow-scrolling: touch;
 }
 .pantalla.activa { display: flex; }
 
@@ -81,7 +83,12 @@ body {
 }
 
 .bloque { flex: 1 1 auto; display: flex; flex-direction: column; gap: 16px; }
-.bloque.centrado { justify-content: center; align-items: center; text-align: center; }
+.bloque.centrado {
+  justify-content: center;
+  justify-content: safe center;   /* si no cabe, no se recorta por arriba */
+  align-items: center;
+  text-align: center;
+}
 
 /* ───────── Inicio ───────── */
 
@@ -197,8 +204,12 @@ body {
   flex-direction: column;
   gap: 2px;
   cursor: pointer;
-  transition: background .15s ease, border-color .15s ease;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+  transition: background .15s ease, border-color .15s ease, transform .12s ease;
 }
+.ficha:active { transform: scale(.985); }
 .ficha small { font-weight: 400; font-size: .7rem; color: var(--texto-tenue); }
 .ficha[aria-checked="true"] {
   background: linear-gradient(140deg, rgba(84, 214, 192, .22), rgba(255, 135, 176, .22));
